@@ -1,6 +1,6 @@
 # SDL_CreateGPUShader
 
-Creates a shader to be used when creating a graphics pipeline.
+Creates a pipeline object to be used in a compute workflow.
 
 ## Header File
 
@@ -23,8 +23,9 @@ SDL_GPUShader * SDL_CreateGPUShader(
 
 ## Return Value
 
-([SDL_GPUShader](SDL_GPUShader) *) Returns a shader object on success, or
-NULL on failure; call [SDL_GetError](SDL_GetError)() for more information.
+([SDL_GPUShader](SDL_GPUShader) *) Returns a compute pipeline object on
+success, or NULL on failure; call [SDL_GetError](SDL_GetError)() for more
+information.
 
 ## Remarks
 
@@ -35,94 +36,125 @@ depending on the shader format. See below for details.
 
 **SPIR-V (GLSL)**
 
-For vertex shaders, use: - Set 0 for samplers, storage textures, and
-storage buffers - Set 1 for uniform data
+For compute shaders, use:
 
-For fragment shaders, use: - Set 2 for samplers, storage textures, and
-storage buffers - Set 3 for uniform data
+- Set 0 for samplers, read-only storage textures, and read-only storage
+  buffers
+- Set 1 for read-write storage textures and read-write storage buffers
+- Set 2 for uniform data
 
 The first resource in a given set must have a `binding` of 0. Additional
 resources must appear at consecutive bindings (1, 2, etc), leaving no gaps
 in the set.
 
-All samplers must come first in the binding order, in order of how they are
-bound via `SDL_BindGPU*Samplers()`.
+All samplers must come first in the binding order of Set 0, in order of how
+they are bound via `SDL_BindGPUComputeSamplers()`.
 
-All storage textures must come after all samplers in the binding order, in
-order of how they are bound via `SDL_Bind*StorageTextures()`.
+All read-only storage textures must come after all samplers in the binding
+order, in order of how they are bound via
+`SDL_BindGPUComputeStorageTextures()`.
 
-All storage buffers must come after all storage textures in the binding
-order, in order of how they are bound via `SDL_Bind*StorageBuffers()`.
+All read-only storage buffers must come after all read-only storage
+textures in the binding order, in order of how they are bound via
+`SDL_BindGPUComputeStorageBuffers()`.
+
+All read-write storage textures must come first in the binding order of Set
+1, in order of how they are bound via `SDL_BeginGPUComputePass()`.
+
+All read-write storage buffers must come after all read-write storage
+textures in the binding order, in order of how they are bound via
+`SDL_BeginGPUComputePass()`.
 
 **Example**
 
-If a vertex shader binds 2 samplers, 2 storage textures, 2 storage buffers,
-and 2 uniform buffers, its binding layout should look like this:
+If a compute shader binds 2 of each resource type, its binding layout
+should look like this:
 
 ```glsl
-// Any samplers come first in the set, in SDL bind slot order
+// Any samplers come first in Set 0, in SDL bind slot order
 layout(set = 0, binding = 0) uniform sampler2D samplerBoundToSlot0;
 layout(set = 0, binding = 1) uniform sampler2D samplerBoundToSlot1;
-// Any storage textures come next in the set, in SDL bind slot order
+// Any read-only storage textures come next in Set 0, in SDL bind slot order
 layout(set = 0, binding = 2) uniform image2D storageTextureBoundToSlot0;
 layout(set = 0, binding = 3) uniform image2D storageTextureBoundToSlot1;
-// Any storage buffers come next in the set, in SDL bind slot order
+// Any read-only storage buffers come next in Set 0, in SDL bind slot order
 layout(set = 0, binding = 4) buffer storageBufferBoundToSlot0 { ... };
 layout(set = 0, binding = 5) buffer storageBufferBoundToSlot1 { ... };
-// Any uniform buffers are in their own set, in SDL slot order
-layout(set = 1, binding = 0) uniform UniformDataBoundToSlot0 { ... };
-layout(set = 1, binding = 1) uniform UniformDataBoundToSlot1 { ... };
+// Any read-write storage textures come first in Set 1, in SDL bind slot order
+layout(set = 1, binding = 0) uniform image2D rwStorageTextureBoundToSlot0;
+layout(set = 1, binding = 1) uniform image2D rwStorageTextureBoundToSlot1;
+// Any read-write storage buffers come next in Set 1, in SDL bind slot order
+layout(set = 1, binding = 2) buffer rwStorageBufferBoundToSlot0 { ... };
+layout(set = 1, binding = 3) buffer rwStorageBufferBoundToSlot1 { ... };
+// Any uniform buffers are in Set 2, in SDL slot order
+layout(set = 2, binding = 0) uniform UniformDataBoundToSlot0 { ... };
+layout(set = 2, binding = 1) uniform UniformDataBoundToSlot1 { ... };
 ```
 
 ---
 
 **DXBC / DXIL (HLSL)**
 
-For vertex shaders, use: - `(t[n], space0)` for sampled textures, storage
-textures, and storage buffers - `(s[n], space0)` for samplers - `(b[n],
-space1)` for uniform data
+For compute shaders, use:
 
-For fragment (aka "pixel") shaders, use: - `(t[n], space2)` for sampled
-textures, storage textures, and storage buffers - `(s[n], space2)` for
-samplers - `(b[n], space3)` for uniform data
+- `(t[n], space0)` for sampled textures, read-only storage textures, and
+  read-only storage buffers
+- `(s[n], space0)` for samplers
+- `(u[n], space1)` for read-write storage textures and read-write storage
+  buffers
+- `(b[n], space2)` for uniform data
 
 The first resource in a given register set must have a register index of
 `0`. Additional resources must appear at consecutive indices (1, 2, etc),
 leaving no gaps in the register set.
 
 All sampled textures must come first in the `t` register set, in order of
-how they are bound via `SDL_BindGPU*Samplers()`.
+how they are bound via `SDL_BindGPUComputeSamplers()`.
 
 All sampler objects must be in the `s` register set, in the same order as
 the textures above.
 
-All storage textures must come after all samplers in the `t` register set,
-in order of how they are bound via `SDL_Bind*StorageTextures()`.
-
-All storage buffers must come after all storage textures in the `t`
+All read-only storage textures must come after all samplers in the `t`
 register set, in order of how they are bound via
-`SDL_Bind*StorageBuffers()`.
+`SDL_BindComputeStorageTextures()`.
+
+All read-only storage buffers must come after all storage textures in the
+`t` register set, in order of how they are bound via
+`SDL_BindComputeStorageBuffers()`.
+
+All read-write storage textures must come first in the `u` register set in
+`space1`, in order of how they are bound via `SDL_BeginGPUComputePass()`.
+
+All read-write storage buffers must come after all read-write storage
+textures in the `u` register set in `space1`, in order of how they are
+bound via `SDL_BeginGPUComputePass()`.
 
 **Example**
 
-If a pixel shader binds 2 samplers, 2 storage textures, 2 storage buffers,
-and 2 uniform buffers, its binding layout should look like this:
+If a compute shader binds 2 of each resource type, the layout should look
+like this:
 
 ```c
 // Any samplers and sampled textures come first in their respective register sets, in SDL bind slot order
-SamplerState SamplerBoundToSlot0 : register( s0, space2 );
-SamplerState SamplerBoundToSlot1 : register( s1, space2 );
-Texture2D SampledTextureBoundToSlot0 : register( t0, space2 );
-Texture2D SampledTextureBoundToSlot1 : register( t1, space2 );
-// Any storage textures come next in the `t` register set, in SDL bind slot order
-Texture2D StorageTextureBoundToSlot0 : register( t2, space2 );
-Texture2D StorageTextureBoundToSlot1 : register( t3, space2 );
-// Any storage buffers come next in the `t` register set, in SDL bind slot order
-ByteAddressBuffer StorageBufferBoundToSlot0 : register( t4, space2 );
-ByteAddressBuffer StorageBufferBoundToSlot1 : register( t5, space2 );
-// Any uniform buffers are in the `b` register set *and* in their own space, in SDL slot order
-cbuffer UniformDataBoundToSlot0 : register( b0, space3 ) { ... };
-cbuffer UniformDataBoundToSlot1 : register( b1, space3 ) { ... };
+SamplerState SamplerBoundToSlot0 : register( s0, space0 );
+SamplerState SamplerBoundToSlot1 : register( s1, space0 );
+Texture2D SampledTextureBoundToSlot0 : register( t0, space0 );
+Texture2D SampledTextureBoundToSlot1 : register( t1, space0 );
+// Any read-only storage textures come next in the `t` register set, in SDL bind slot order
+Texture2D StorageTextureBoundToSlot0 : register( t2, space0 );
+Texture2D StorageTextureBoundToSlot1 : register( t3, space0 );
+// Any read-only storage buffers come next in the `t` register set, in SDL bind slot order
+ByteAddressBuffer StorageBufferBoundToSlot0 : register( t4, space0 );
+ByteAddressBuffer StorageBufferBoundToSlot1 : register( t5, space0 );
+// Any read-write storage textures come first in the `u` register set in space1, in SDL bind slot order
+RWTexture2D RWStorageTextureBoundToSlot0 : register( u0, space1 );
+RWTexture2D RWStorageTextureBoundToSlot1 : register( u1, space1 );
+// Any read-write storage buffers come next in the `u` register set in space1, in SDL bind slot order
+RWByteAddressBuffer RWStorageTextureBoundToSlot0 : register( u2, space1 );
+RWByteAddressBuffer RWStorageTextureBoundToSlot1 : register( u3, space1 );
+// Any uniform buffers are in the `b` register set in space2, in SDL slot order
+cbuffer UniformDataBoundToSlot0 : register( b0, space2 ) { ... };
+cbuffer UniformDataBoundToSlot1 : register( b1, space2 ) { ... };
 ```
 
 ---
@@ -131,81 +163,84 @@ cbuffer UniformDataBoundToSlot1 : register( b1, space3 ) { ... };
 
 The first resource in a given argument table must have an index of `0`.
 Additional resources must appear at consecutive indices (1, 2, etc),
-leaving no gaps in the table. (_Except_ in the case of vertex buffers,
-which are mentioned below.)
+leaving no gaps in the table.
 
 All sampled textures must come first in the `[[texture]]` argument table,
-in order of how they are bound via `SDL_BindGPU*Samplers()`.
+in order of how they are bound via `SDL_BindGPUComputeSamplers()`.
 
 All sampler objects must be in the `[[sampler]]` argument table, in the
 same order as the textures above.
 
-All storage textures must come after all sampled textures in the
+All read-only storage textures must come after all sampled textures in the
 `[[texture]]` argument table, in order of how they are bound via
-`SDL_BindGPU*StorageTextures()`.
+`SDL_BindGPUComputeStorageTextures()`.
+
+All read-write storage textures must come after all read-only storage
+textures in the `[[texture]]` argument table, in order of how they are
+bound via `SDL_BeginGPUComputePass()`.
 
 All uniform buffers must come first in the `[[buffer]]` argument table, in
-order of their slots in `SDL_PushGPU*UniformData()`.
+order of their slots in `SDL_PushGPUComputeUniformData()`.
 
-All storage buffers must come after all uniform buffers in the `[[buffer]]`
-argument table, in order of how they are bound via
-`SDL_BindGPU*StorageBuffers()`.
+All read-only storage buffers must come after all uniform buffers in the
+`[[buffer]]` argument table, in order of how they are bound via
+`SDL_BindGPUComputeStorageBuffers()`.
 
-In Metal, vertex buffers are also included in the `[[buffer]]` argument
-table. To work around this, SDL forces the vertex buffer bound to slot 0 to
-be bound at `[[buffer(14)]]`. The vertex buffer in slot 1 will be bound to
-`[[buffer(15)]]`, and so on. Rather than manually authoring vertex buffer
-indices, use the `[[stage_in]]` attribute which will automatically use the
-vertex input information from the
-[SDL_GPUGraphicsPipeline](SDL_GPUGraphicsPipeline).
+All read-write storage buffers must come after all read-only storage
+buffers in the `[[buffer]]` argument table, in order of how they are bound
+via `SDL_BeginGPUComputePass()`.
 
 **Example**
 
-For a vertex shader with 1 vertex buffer, 2 samplers, 2 storage textures, 2
-storage buffers, and 2 uniform buffers, the main function signature should
-look something like this:
+For a compute shader binding 2 of each resource type, the main function
+signature should look like this:
 
 ```c++
-vertex VertexOutput ExampleVertexShader(
-    // Vertex buffers are their own special thing...
-    SomeVertexInput input [[stage_in]], // alternatively, SomeVertexInput input [[buffer(14)]]
+kernel void ExampleComputeShader(
     // Any samplers go in the `sampler` table, in SDL bind slot order
     sampler samplerBoundToSlot0 [[sampler(0)]],
     sampler samplerBoundToSlot1 [[sampler(1)]],
     // Any sampled textures come first in the `texture` table, in SDL bind slot order
     texture2d<float> sampledTextureBoundToSlot0 [[texture(0)]],
     texture2d<float> sampledTextureBoundToSlot1 [[texture(1)]],
-    // Any storage textures come next in the `texture` table, in SDL bind slot order
+    // Any read-only storage textures come next in the `texture` table, in SDL bind slot order
     texture2d<float> storageTextureBoundToSlot0 [[texture(2)]],
     texture2d<float> storageTextureBoundToSlot1 [[texture(3)]],
+    // Any read-write storage textures come next in the `texture` table, in SDL bind slot order
+    texture2d<float, access::write> rwStorageTextureBoundToSlot0 [[texture(4)]];
+    texture2d<float, access::write> rwStorageTextureBoundToSlot1 [[texture(5)]];
     // Any uniform buffers come first in the `buffer` table, in SDL slot order
     constant SomeUniformStruct uniformDataBoundToSlot0 [[buffer(0)]],
     constant SomeUniformStruct uniformDataBoundToSlot1 [[buffer(1)]],
-    // Any storage buffers come next in the `buffer` table, in SDL bind slot order
+    // Any read-only storage buffers come next in the `buffer` table, in SDL bind slot order
     device SomeBufferStruct& storageBufferBoundToSlot0 [[buffer(2)]],
     device SomeBufferStruct& storageBufferBoundToSlot1 [[buffer(3)]]);
-
+    // Any read-write storage buffers come next in the `buffer` table, in SDL bind slot order
+    device SomeBufferStruct& rwStorageBufferBoundToSlot0 [[buffer(4)]];
+    device SomeBufferStruct& rwStorageBufferBoundToSlot1 [[buffer(5)]]);
 ```
 
 ---
 
-Shader semantics other than system-value semantics do not matter in D3D12.
-For ease of use, the SDL implementation assumes that non system-value
-semantics will all be `TEXCOORD`. If you are using HLSL as the shader
-source language, your vertex semantics should start at `TEXCOORD0` and
-increment like so: `TEXCOORD1`, `TEXCOORD2`, etc.
+**WGSL (WebGPU Shading Language)**
 
-If you wish to change the semantic prefix to something other than
-`TEXCOORD` you can use
-[SDL_PROP_GPU_DEVICE_CREATE_D3D12_SEMANTIC_NAME_STRING](SDL_PROP_GPU_DEVICE_CREATE_D3D12_SEMANTIC_NAME_STRING)
-with
-[SDL_CreateGPUDeviceWithProperties](SDL_CreateGPUDeviceWithProperties)().
+For WGSL, use the following order: - 0: Sampled textures, followed by
+read-only storage textures, followed by read-only storage buffers - 1:
+Read-write storage textures, followed by read-write storage buffers - 2:
+Uniform buffers
 
-There are optional properties that can be provided through `props`. These
-are the supported properties:
+Note that WebGPU does not differentiate between simultaneous read-write and
+non-simultaneous read-write. This means that any storage bind with both
+READ & WRITE accesses will be treated as if it were simultaneous. If
+simultaneous RW is unsupported, the backend will fall back to write-only.
 
-- [`SDL_PROP_GPU_SHADER_CREATE_NAME_STRING`](SDL_PROP_GPU_SHADER_CREATE_NAME_STRING):
-  a name that can be displayed in debugging tools.
+**Example**
+
+For a compute shader binding 2 of each resource type, the binds should look
+like this:
+
+```wgsl // Sampled textures come first, followed by the sampler, in SDL
+slot order.
 
 ## Version
 
@@ -213,6 +248,14 @@ This function is available since SDL 3.2.0.
 
 ## See Also
 
+- [SDL_BindGPUComputePipeline](SDL_BindGPUComputePipeline)
+- [SDL_ReleaseGPUComputePipeline](SDL_ReleaseGPUComputePipeline)
+- [SDL_CreateGPUShader](SDL_CreateGPUShader)
+- [SDL_BindGPUGraphicsPipeline](SDL_BindGPUGraphicsPipeline)
+- [SDL_ReleaseGPUGraphicsPipeline](SDL_ReleaseGPUGraphicsPipeline)
+- [SDL_BindGPUVertexSamplers](SDL_BindGPUVertexSamplers)
+- [SDL_BindGPUFragmentSamplers](SDL_BindGPUFragmentSamplers)
+- [SDL_ReleaseGPUSampler](SDL_ReleaseGPUSampler)
 - [SDL_CreateGPUGraphicsPipeline](SDL_CreateGPUGraphicsPipeline)
 - [SDL_ReleaseGPUShader](SDL_ReleaseGPUShader)
 

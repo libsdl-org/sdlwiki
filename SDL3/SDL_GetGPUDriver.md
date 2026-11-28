@@ -30,8 +30,8 @@ The GPU drivers are presented in the order in which they are normally
 checked during initialization.
 
 The names of drivers are all simple, low-ASCII identifiers, like "vulkan",
-"metal" or "direct3d12". These never have Unicode characters, and are not
-meant to be proper names.
+"metal", "direct3d12", or "webgpu". These never have Unicode characters,
+and are not meant to be proper names.
 
 ## Version
 

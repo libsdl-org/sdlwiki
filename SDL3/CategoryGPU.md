@@ -260,6 +260,32 @@ operating system:
 - iOS/tvOS requires an A9 GPU or newer
 - iOS Simulator and tvOS Simulator are unsupported
 
+### WebGPU
+
+SDL driver name: "webgpu"
+
+WebGPU support is complicated and rapidly updating, so there's no exact
+list. Generally speaking, if you're using a modern browser you can use
+WebGPU.
+
+The backend requires these WebGPU features to run: - `BGRA8UnormStorage` -
+`CoreFeaturesAndLimits` - `Depth32FloatStencil8` - `DepthClipControl` -
+`Float32Filterable` - `IndirectFirstInstance` - `RG11B10UfloatRenderable`
+
+The backend also optionally supports some features. These features are not
+required for the backend to run, but they are required for specific SDLGPU
+functionality: - `Float32Blendable` Required for blending Float32 textures.
+The backend will safely disable blending if this is unsupported. -
+`TextureCompressionASTC` - `TextureCompressionASTCSliced3D` Required for
+ASTC texture format support. - `TextureCompressionBC` -
+`TextureCompressionBCSliced3D` Required for BC texture format support -
+`TextureFormatsTier1` - `TextureFormatsTier2` Required for a lot of stuff,
+mostly related to texture sampling & access. It's too much to list here.
+
+Both all required and optional features will be requested automatically
+during device creation. If debug mode is enabled, any unsupported features
+will be logged.
+
 ## Coordinate System
 
 The GPU API uses a left-handed coordinate system, following the convention
@@ -366,6 +392,7 @@ etc. They are the following, per platform:
   Debug Executable..., select your application, set "GPU Frame Capture" to
   "Metal" in scheme "Options" window, run your app, and click the small
   Metal icon on the bottom to capture a frame)
+* For WebGPU, check your browser's developer console.
 
 Aside from that, you may want to enable additional debug layers to receive
 more detailed error messages, based on your GPU backend:
@@ -378,6 +405,9 @@ more detailed error messages, based on your GPU backend:
   that should be installed.
 * For Metal, it should be enough just to run the application from XCode to
   receive detailed errors or warnings in the output.
+* For WebGPU, you usually don't need to do anything, as the browser will
+  report detailed errors. However, some browsers may only provide error
+  messages in beta / preview builds, so keep that in mind.
 
 Don't hesitate to use tools as RenderDoc when encountering runtime issues
 or unexpected output on screen, quick GPU frame inspection can usually help

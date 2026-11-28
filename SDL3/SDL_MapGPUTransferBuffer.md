@@ -35,6 +35,10 @@ You must unmap the transfer buffer before encoding upload commands using
 owned by the graphics driver - do NOT call [SDL_free](SDL_free)() on the
 returned pointer.
 
+Note that for the WebGPU backend, mapping download buffers is a very
+expensive procedure. Mapping download buffers with the WebGPU backend is
+strongly discouraged.
+
 ## Version
 
 This function is available since SDL 3.2.0.
