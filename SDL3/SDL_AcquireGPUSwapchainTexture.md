@@ -57,10 +57,6 @@ The swapchain texture is managed by the implementation and must not be
 freed by the user. You MUST NOT call this function from any thread other
 than the one that created the window.
 
-**WARNING**: WebGPU has an edge case in which mapping a transfer buffer
-destroys any currently acquired swapchain textures! Always remember to
-acquire your swapchain texture AFTER you've mapped your transfer buffers!
-
 ## Thread Safety
 
 This function should only be called from the thread that created the

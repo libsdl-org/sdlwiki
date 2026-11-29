@@ -35,7 +35,6 @@ The GPU driver name can be one of the following:
 - "vulkan": [Vulkan](CategoryGPU#vulkan)
 - "direct3d12": [D3D12](CategoryGPU#d3d12)
 - "metal": [Metal](CategoryGPU#metal)
-- "webgpu": [WebGPU](CategoryGPU#webgpu)
 - NULL: let SDL pick the optimal driver
 
 ## Version

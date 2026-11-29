@@ -35,9 +35,6 @@ responsible for avoiding data races, as there is no data synchronization
 within a compute pass. Note that SIMULTANEOUS usage is only supported by a
 limited number of texture formats.
 
-Note that WebGPU does not distinguish between READ | WRITE and SIMULTANEOUS
-read-write.
-
 ## Version
 
 This datatype is available since SDL 3.2.0.
