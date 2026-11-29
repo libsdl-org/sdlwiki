@@ -74,6 +74,7 @@ probably want to look at the [API by category](APIByCategory) instead.
 - [CategoryVersion](CategoryVersion)
 - [CategoryVideo](CategoryVideo)
 - [CategoryVulkan](CategoryVulkan)
+- [CategoryWgpu](CategoryWgpu)
 <!-- END CATEGORY LIST -->
 
 ## Functions
