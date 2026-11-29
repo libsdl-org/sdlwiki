@@ -1334,8 +1334,6 @@ to look at the Functions section [in a specific category](APIByCategory) instead
 - [SDL_wcstoll](SDL_wcstoll)
 - [SDL_wcstoul](SDL_wcstoul)
 - [SDL_wcstoull](SDL_wcstoull)
-- [SDL_WGPU_CreateSurface](SDL_WGPU_CreateSurface)
-- [SDL_WGPU_DestroySurface](SDL_WGPU_DestroySurface)
 - [SDL_WindowHasSurface](SDL_WindowHasSurface)
 - [SDL_WindowSupportsGPUPresentMode](SDL_WindowSupportsGPUPresentMode)
 - [SDL_WindowSupportsGPUSwapchainComposition](SDL_WindowSupportsGPUSwapchainComposition)
