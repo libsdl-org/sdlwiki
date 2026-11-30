@@ -1364,6 +1364,16 @@ SDL_MetalView SDL_Metal_CreateView(SDL_Window *window);  // Create a CAMetalLaye
 void SDL_Metal_DestroyView(SDL_MetalView view);          // Destroy an existing SDL_MetalView object.
 void * SDL_Metal_GetLayer(SDL_MetalView view);           // Get a pointer to the backing CAMetalLayer for the given view.
 
+// ██╗    ██╗  ██████╗  ██████╗  ██╗   ██╗
+// ██║    ██║ ██╔════╝  ██╔══██╗ ██║   ██║
+// ██║ █╗ ██║ ██║  ███╗ ██████╔╝ ██║   ██║
+// ██║███╗██║ ██║   ██║ ██╔═══╝  ██║   ██║
+// ╚███╔███╔╝ ╚██████╔╝ ██║      ╚██████╔╝
+//  ╚══╝╚══╝   ╚═════╝  ╚═╝       ╚═════╝
+
+bool SDL_WGPU_CreateSurface(SDL_Window *window, WGPUInstance instance, WGPUSurface *surface);  // Create a new WebGPU surface.
+void SDL_WGPU_DestroySurface(WGPUSurface surface);                                             // Destroy a WebGPU surface.
+
 // ██████╗  ██╗       █████╗  ████████╗ ███████╗  ██████╗  ██████╗  ███╗   ███╗
 // ██╔══██╗ ██║      ██╔══██╗ ╚══██╔══╝ ██╔════╝ ██╔═══██╗ ██╔══██╗ ████╗ ████║
 // ██████╔╝ ██║      ███████║    ██║    █████╗   ██║   ██║ ██████╔╝ ██╔████╔██║

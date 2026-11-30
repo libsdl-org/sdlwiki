@@ -189,6 +189,58 @@ vertex VertexOutput ExampleVertexShader(
 
 ---
 
+**WGSL (WebGPU Shading Language)**
+
+For vertex shaders, use: - Group 0 for samplers, storage textures, and
+storage buffers - Group 1 for uniform data
+
+For fragment shaders, use: - Group 2 for samplers, storage textures, and
+storage buffers - Group 3 for uniform data
+
+The first resource in a given set must have a `binding` of 0. Additional
+resources must appear at consecutive bindings (1, 2, etc), leaving no gaps
+in the set.
+
+All sampled textures must come first in the binding order, followed by
+their associated sampler, in order of how they are bound via
+`SDL_BindGPU*Samplers()`.
+
+All storage textures must come after all samplers and sampled textures in
+the binding order, in order of how they are bound via
+`SDL_Bind*StorageTextures()`.
+
+All storage buffers must come after all storage textures in the binding
+order, in order of how they are bound via `SDL_Bind*StorageBuffers()`.
+
+Note that WebGPU has... odd alignment rules. All types must be aligned to a
+power of two, but can be any size. Consult the
+[WebGPU spec](https://www.w3.org/TR/WGSL/#alignment-and-size)
+for more.
+
+**Example**
+
+If a vertex shader binds 2 samplers, 2 storage textures, 2 storage buffers,
+and 2 uniform buffers, its binding layout should look like this:
+
+```wgsl
+    // Sampled textures come first, followed by the sampler, in SDL slot order.
+    \@group(0) \@binding(0) var sampledTextureBoundToSlot0: ...
+    \@group(0) \@binding(1) var samplerBoundToSlot0: sampler
+    \@group(0) \@binding(2) var sampledTextureBoundToSlot1: ...
+    \@group(0) \@binding(3) var samplerBoundToSlot1: sampler
+    // Any storage textures come next, in SDL slot order.
+    \@group(0) \@binding(4) var storageTextureBoundToSlot0: ...
+    \@group(0) \@binding(5) var storageTextureBoundToSlot1: ...
+    // Any storage buffers come next, in SDL slot order.
+    \@group(0) \@binding(6) var<storage, ...> storageBufferBoundToSlot0: ...
+    \@group(0) \@binding(7) var<storage, ...> storageBufferBoundToSlot1: ...
+    // Any uniform buffers are in their own set, in SDL slot order.
+    \@group(1) \@binding(0) var<uniform> uniformBufferBoundToSlot0: ...
+    \@group(1) \@binding(1) var<uniform> uniformBufferBoundToSlot1: ...
+```
+
+---
+
 Shader semantics other than system-value semantics do not matter in D3D12.
 For ease of use, the SDL implementation assumes that non system-value
 semantics will all be `TEXCOORD`. If you are using HLSL as the shader

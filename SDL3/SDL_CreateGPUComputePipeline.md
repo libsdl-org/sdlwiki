@@ -222,6 +222,51 @@ kernel void ExampleComputeShader(
 
 ---
 
+**WGSL (WebGPU Shading Language)**
+
+For WGSL, use the following order:
+
+- 0: Sampled textures, followed by read-only storage textures, followed by
+  read-only storage buffers
+- 1: Read-write storage textures, followed by read-write storage buffers
+- 2: Uniform buffers
+
+Note that WebGPU does not differentiate between simultaneous read-write and
+non-simultaneous read-write. This means that any storage bind with both
+READ & WRITE accesses will be treated as if it were simultaneous. If
+simultaneous RW is unsupported, the backend will fall back to write-only.
+
+**Example**
+
+For a compute shader binding 2 of each resource type, the binds should look
+like this:
+
+```wgsl
+    // Sampled textures come first, followed by the sampler, in SDL slot order.
+    \@group(0) \@binding(0) var sampledTextureBoundToSlot0: ...
+    \@group(0) \@binding(1) var samplerBoundToSlot0: sampler
+    \@group(0) \@binding(2) var sampledTextureBoundToSlot1: ...
+    \@group(0) \@binding(3) var samplerBoundToSlot1: sampler
+    // Any read-only storage textures come next, in SDL slot order.
+    \@group(0) \@binding(4) var readOnlyStorageTextureBoundToSlot0: ...
+    \@group(0) \@binding(5) var readOnlyStorageTextureBoundToSlot1: ...
+    // Any read-only storage buffers come next, in SDL slot order.
+    \@group(0) \@binding(6) var<storage, ...> readOnlyStorageBufferBoundToSlot0: ...
+    \@group(0) \@binding(7) var<storage, ...> readOnlyStorageBufferBoundToSlot1: ...
+    // Read-write storage textures and buffers have their own bind group.
+    // Read-write storage textures go first, in SDL slot order.
+    \@group(1) \@binding(0) var readWriteStorageTextureBoundToSlot0: ...
+    \@group(1) \@binding(1) var readWriteStorageTextureBoundToSlot1: ...
+    // Any read-write storage textures come next, in SDL slot order.
+    \@group(1) \@binding(2) var<storage, ...> readWriteStorageBufferBoundToSlot0: ...
+    \@group(1) \@binding(3) var<storage, ...> readWriteStorageBufferBoundToSlot1: ...
+    // Any uniform buffers are in their own set, in SDL slot order.
+    \@group(2) \@binding(0) var<uniform> uniformBufferBoundToSlot0: ...
+    \@group(2) \@binding(1) var<uniform> uniformBufferBoundToSlot1: ...
+```
+
+---
+
 There are optional properties that can be provided through `props`. These
 are the supported properties:
 
