@@ -98,11 +98,6 @@ On macOS:
 - [`SDL_PROP_WINDOW_COCOA_METAL_VIEW_TAG_NUMBER`](SDL_PROP_WINDOW_COCOA_METAL_VIEW_TAG_NUMBER):
   the NSInteger tag associated with metal views on the window
 
-On OpenVR:
-
-- [`SDL_PROP_WINDOW_OPENVR_OVERLAY_ID_NUMBER`](SDL_PROP_WINDOW_OPENVR_OVERLAY_ID_NUMBER):
-  the OpenVR Overlay Handle ID for the associated overlay window.
-
 On QNX:
 
 - [`SDL_PROP_WINDOW_QNX_WINDOW_POINTER`](SDL_PROP_WINDOW_QNX_WINDOW_POINTER):
