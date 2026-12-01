@@ -66,5 +66,6 @@ A more human-friendly version is over in [APIByCategory](APIByCategory), if you 
 - [CategoryVersion](CategoryVersion)
 - [CategoryVideo](CategoryVideo)
 - [CategoryVulkan](CategoryVulkan)
+- [CategoryWGPU](CategoryWGPU)
 <!-- END CATEGORY LIST -->
 
