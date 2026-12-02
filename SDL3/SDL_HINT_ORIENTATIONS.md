@@ -24,6 +24,10 @@ This variable is a space delimited list of the following values:
 - "Portrait"
 - "PortraitUpsideDown"
 
+If this hint isn't set, Android uses the orientation from the activity's
+android:screenOrientation in the manifest, if any, and iOS uses the
+orientations from the application's Info.plist.
+
 This hint should be set before SDL is initialized.
 
 ## Version
