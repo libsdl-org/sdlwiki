@@ -80,6 +80,8 @@ might be easier to look at the Enums section [in a specific category](APIByCateg
 - [SDL_MatrixCoefficients](SDL_MatrixCoefficients)
 - [SDL_MessageBoxColorType](SDL_MessageBoxColorType)
 - [SDL_MouseWheelDirection](SDL_MouseWheelDirection)
+- [SDL_NotificationActionType](SDL_NotificationActionType)
+- [SDL_NotificationPriority](SDL_NotificationPriority)
 - [SDL_PackedLayout](SDL_PackedLayout)
 - [SDL_PackedOrder](SDL_PackedOrder)
 - [SDL_PathType](SDL_PathType)

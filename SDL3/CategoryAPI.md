@@ -1782,6 +1782,8 @@ probably want to look at the [API by category](APIByCategory) instead.
 - [SDL_MatrixCoefficients](SDL_MatrixCoefficients)
 - [SDL_MessageBoxColorType](SDL_MessageBoxColorType)
 - [SDL_MouseWheelDirection](SDL_MouseWheelDirection)
+- [SDL_NotificationActionType](SDL_NotificationActionType)
+- [SDL_NotificationPriority](SDL_NotificationPriority)
 - [SDL_PackedLayout](SDL_PackedLayout)
 - [SDL_PackedOrder](SDL_PackedOrder)
 - [SDL_PathType](SDL_PathType)
