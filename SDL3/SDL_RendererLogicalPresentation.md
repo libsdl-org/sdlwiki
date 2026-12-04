@@ -16,7 +16,7 @@ typedef enum SDL_RendererLogicalPresentation
     SDL_LOGICAL_PRESENTATION_LETTERBOX,     /**< The rendered content is fit to the largest dimension and the other dimension is letterboxed with the clear color */
     SDL_LOGICAL_PRESENTATION_OVERSCAN,      /**< The rendered content is fit to the smallest dimension and the other dimension extends beyond the output bounds */
     SDL_LOGICAL_PRESENTATION_INTEGER_SCALE, /**< The rendered content is scaled up by integer multiples to fit the output resolution */
-    SDL_LOGICAL_PRESENTATION_CUSTOM         /**< The rendered content is stretched to a rectangle set with SDL_SetRenderLogicalPresentationRect() */
+    SDL_LOGICAL_PRESENTATION_CUSTOM         /**< The rendered content is stretched to a rectangle set with SDL_SetRenderLogicalPresentationRect() (since SDL 3.6.0) */
 } SDL_RendererLogicalPresentation;
 ```
 

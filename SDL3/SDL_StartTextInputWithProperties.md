@@ -59,20 +59,23 @@ These are the supported properties:
   is not set, and defaults to false if
   [SDL_HINT_RETURN_KEY_HIDES_IME](SDL_HINT_RETURN_KEY_HIDES_IME) is "1".
 - [`SDL_PROP_TEXTINPUT_TITLE_STRING`](SDL_PROP_TEXTINPUT_TITLE_STRING) - a
-  title for the top of the on-screen keyboard window, if it has one.
+  title for the top of the on-screen keyboard window, if it has one. (since
+  SDL 3.6.0)
 - [`SDL_PROP_TEXTINPUT_PLACEHOLDER_STRING`](SDL_PROP_TEXTINPUT_PLACEHOLDER_STRING)
   - the placeholder shown before the user starts typing, when the field is
-  empty.
+  empty. (since SDL 3.6.0)
 - [`SDL_PROP_TEXTINPUT_DEFAULT_TEXT_STRING`](SDL_PROP_TEXTINPUT_DEFAULT_TEXT_STRING)
-  - text to prefill the text field with.
+  - text to prefill the text field with. (since SDL 3.6.0)
 - [`SDL_PROP_TEXTINPUT_MAX_LENGTH_NUMBER`](SDL_PROP_TEXTINPUT_MAX_LENGTH_NUMBER)
-  - maximum length for the text field, in characters (not bytes).
+  - maximum length for the text field, in characters (not bytes). (since
+  SDL 3.6.0)
 - [`SDL_PROP_TEXTINPUT_KEYBOARD_MARGIN_NUMBER`](SDL_PROP_TEXTINPUT_KEYBOARD_MARGIN_NUMBER)
   - the space, in window coordinates, to keep between the bottom of the
   text input area and the top of the on-screen keyboard when the view is
   moved to keep the text input area visible, defaults to the value of
   [SDL_HINT_TEXTINPUT_KEYBOARD_MARGIN](SDL_HINT_TEXTINPUT_KEYBOARD_MARGIN),
   which defaults to 0. This is currently supported on Android and iOS.
+  (since SDL 3.6.0)
 
 On Android you can directly specify the input type:
 
@@ -86,7 +89,8 @@ On HarmonyOS/OpenHarmony you can directly specify the input type:
 - [`SDL_PROP_TEXTINPUT_OPENHARMONY_INPUTTYPE_NUMBER`](SDL_PROP_TEXTINPUT_OPENHARMONY_INPUTTYPE_NUMBER)
   - the text input type to use, overriding other properties. This is
   documented at
-  https://developer.android.com/reference/android/text/InputType
+  https://developer.android.com/reference/android/text/InputType (since SDL
+  3.6.0)
 
 ## Thread Safety
 

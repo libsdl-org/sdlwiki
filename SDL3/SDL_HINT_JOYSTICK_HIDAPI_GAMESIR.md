@@ -26,7 +26,7 @@ This hint should be set before initializing joysticks and gamepads.
 
 ## Version
 
-This hint is available since SDL 3.5.0.
+This hint is available since SDL 3.6.0.
 
 ----
 [CategoryAPI](CategoryAPI), [CategoryAPIMacro](CategoryAPIMacro), [CategoryHints](CategoryHints)

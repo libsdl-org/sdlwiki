@@ -97,12 +97,12 @@ With the direct3d12 renderer:
 With the metal renderer:
 
 - [`SDL_PROP_RENDERER_METAL_DEVICE_POINTER`](SDL_PROP_RENDERER_METAL_DEVICE_POINTER):
-  the MTLDevice associated with the renderer
+  the MTLDevice associated with the renderer (since SDL 3.6.0)
 - [`SDL_PROP_RENDERER_METAL_COMMAND_QUEUE_POINTER`](SDL_PROP_RENDERER_METAL_COMMAND_QUEUE_POINTER):
   the MTLCommandQueue associated with the renderer. Work submitted on this
   queue will be ordered relative to other rendering.
   [SDL_FlushRenderer](SDL_FlushRenderer)() can be used to guarantee the
-  current rendering has been submitted.
+  current rendering has been submitted. (since SDL 3.6.0)
 
 With the vulkan renderer:
 

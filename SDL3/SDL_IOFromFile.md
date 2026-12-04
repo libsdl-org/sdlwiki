@@ -100,7 +100,7 @@ The following properties may be set at creation time by SDL:
   a pointer, that can be cast to an OpenHarmony/HarmonyOS `RawFile64 *`,
   that this [SDL_IOStream](SDL_IOStream) is using to access the filesystem.
   If SDL used some other method to access the filesystem, this property
-  will not be set.
+  will not be set. (since SDL 3.6.0)
 
 ## Thread Safety
 

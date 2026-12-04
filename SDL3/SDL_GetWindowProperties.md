@@ -60,11 +60,11 @@ On Android:
 On OpenHarmony/HarmonyOS:
 
 - [`SDL_PROP_WINDOW_OPENHARMONY_XCOMPONENT_POINTER`](SDL_PROP_WINDOW_OPENHARMONY_XCOMPONENT_POINTER):
-  the OH_NativeXComponent associated with the window
+  the OH_NativeXComponent associated with the window (since SDL 3.6.0)
 - [`SDL_PROP_WINDOW_OPENHARMONY_WINDOW_POINTER`](SDL_PROP_WINDOW_OPENHARMONY_WINDOW_POINTER):
-  the OHNativeWindow associated with the window
+  the OHNativeWindow associated with the window (since SDL 3.6.0)
 - [`SDL_PROP_WINDOW_OPENHARMONY_SURFACE_POINTER`](SDL_PROP_WINDOW_OPENHARMONY_SURFACE_POINTER):
-  the EGLSurface associated with the window
+  the EGLSurface associated with the window (since SDL 3.6.0)
 
 On iOS:
 
@@ -106,9 +106,9 @@ On OpenVR:
 On QNX:
 
 - [`SDL_PROP_WINDOW_QNX_WINDOW_POINTER`](SDL_PROP_WINDOW_QNX_WINDOW_POINTER):
-  the screen_window_t associated with the window.
+  the screen_window_t associated with the window. (since SDL 3.6.0)
 - [`SDL_PROP_WINDOW_QNX_SURFACE_POINTER`](SDL_PROP_WINDOW_QNX_SURFACE_POINTER):
-  the EGLSurface associated with the window
+  the EGLSurface associated with the window (since SDL 3.6.0)
 
 On Vivante:
 
@@ -151,7 +151,8 @@ beyond the visible frame (see docs/README-wayland.md for details).
   [SDL_PROP_WINDOW_CREATE_WAYLAND_WINDOW_ID_STRING](SDL_PROP_WINDOW_CREATE_WAYLAND_WINDOW_ID_STRING),
   and used as an identifier for session management. Setting this to null or
   an empty string ("") before hiding or destroying the window will cause
-  any session information associated with the window to be removed
+  any session information associated with the window to be removed (since
+  SDL 3.6.0)
 - [`SDL_PROP_WINDOW_WAYLAND_XDG_SURFACE_POINTER`](SDL_PROP_WINDOW_WAYLAND_XDG_SURFACE_POINTER):
   the xdg_surface associated with the window
 - [`SDL_PROP_WINDOW_WAYLAND_XDG_TOPLEVEL_POINTER`](SDL_PROP_WINDOW_WAYLAND_XDG_TOPLEVEL_POINTER):
@@ -163,13 +164,13 @@ beyond the visible frame (see docs/README-wayland.md for details).
 - [`SDL_PROP_WINDOW_WAYLAND_XDG_POSITIONER_POINTER`](SDL_PROP_WINDOW_WAYLAND_XDG_POSITIONER_POINTER):
   the xdg_positioner associated with the window, in popup mode
 - [`SDL_PROP_WINDOW_WAYLAND_BORDER_INSET_LEFT_NUMBER`](SDL_PROP_WINDOW_WAYLAND_BORDER_INSET_LEFT_NUMBER):
-  the left border inset of the visible window
+  the left border inset of the visible window (since SDL 3.6.0)
 - [`SDL_PROP_WINDOW_WAYLAND_BORDER_INSET_TOP_NUMBER`](SDL_PROP_WINDOW_WAYLAND_BORDER_INSET_TOP_NUMBER):
-  the top border inset of the visible window
+  the top border inset of the visible window (since SDL 3.6.0)
 - [`SDL_PROP_WINDOW_WAYLAND_BORDER_INSET_RIGHT_NUMBER`](SDL_PROP_WINDOW_WAYLAND_BORDER_INSET_RIGHT_NUMBER):
-  the right border inset of the visible window
+  the right border inset of the visible window (since SDL 3.6.0)
 - [`SDL_PROP_WINDOW_WAYLAND_BORDER_INSET_BOTTOM_NUMBER`](SDL_PROP_WINDOW_WAYLAND_BORDER_INSET_BOTTOM_NUMBER):
-  the bottom border inset of the visible window
+  the bottom border inset of the visible window (since SDL 3.6.0)
 
 On X11:
 
@@ -193,7 +194,7 @@ On visionOS:
   the current settings of the window in JSON format, or NULL if the window
   has standard UIKit behavior.
   [SDL_EVENT_WINDOW_SETTINGS_CHANGED](SDL_EVENT_WINDOW_SETTINGS_CHANGED) is
-  sent when this value changes.
+  sent when this value changes. (since SDL 3.6.0)
 
 ## Thread Safety
 

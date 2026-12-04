@@ -65,7 +65,7 @@ These are the supported properties:
 - [`SDL_PROP_WINDOW_CREATE_MOUSE_GRABBED_BOOLEAN`](SDL_PROP_WINDOW_CREATE_MOUSE_GRABBED_BOOLEAN):
   true if the window starts with grabbed mouse focus
 - [`SDL_PROP_WINDOW_CREATE_MOUSE_PASSTHROUGH_BOOLEAN`](SDL_PROP_WINDOW_CREATE_MOUSE_PASSTHROUGH_BOOLEAN):
-  true if the window should be transparent to mouse input
+  true if the window should be transparent to mouse input (since SDL 3.6.0)
 - [`SDL_PROP_WINDOW_CREATE_OPENGL_BOOLEAN`](SDL_PROP_WINDOW_CREATE_OPENGL_BOOLEAN):
   true if the window will be used with OpenGL rendering
 - [`SDL_PROP_WINDOW_CREATE_PARENT_POINTER`](SDL_PROP_WINDOW_CREATE_PARENT_POINTER):
@@ -127,7 +127,7 @@ These are additional supported properties on Wayland:
   - a string used as a stable identifier for toplevel windows for the
   purpose of allowing the compositor to save/restore their state between
   runs. This should be human readable, but not translated, and must be
-  unique for each individual window.
+  unique for each individual window. (since SDL 3.6.0)
 - [`SDL_PROP_WINDOW_CREATE_WAYLAND_WL_SURFACE_POINTER`](SDL_PROP_WINDOW_CREATE_WAYLAND_WL_SURFACE_POINTER)
   - the wl_surface associated with the window, if you want to wrap an
   existing window. See [README-wayland](README-wayland) for more
@@ -135,6 +135,7 @@ These are additional supported properties on Wayland:
 - [`SDL_PROP_WINDOW_CREATE_WAYLAND_ENABLE_INSETS_BOOLEAN`](SDL_PROP_WINDOW_CREATE_WAYLAND_ENABLE_INSETS_BOOLEAN)
   - true if the application wants to enable custom border inset window
   properties. See [README-wayland](README-wayland) for more information.
+  (since SDL 3.6.0)
 
 These are additional supported properties on Windows:
 
@@ -145,7 +146,8 @@ These are additional supported properties on Windows:
   optional, another window to share pixel format with, useful for OpenGL
   windows
 - [`SDL_PROP_WINDOW_CREATE_WIN32_STYLE_EX_NUMBER`](SDL_PROP_WINDOW_CREATE_WIN32_STYLE_EX_NUMBER):
-  the window style (WS_EX_*) flags to use instead of the defaults.
+  the window style (WS_EX_*) flags to use instead of the defaults. (since
+  SDL 3.6.0)
 
 These are additional supported properties with X11:
 
@@ -180,7 +182,7 @@ These are additional supported properties with visionOS:
   setting string then the window is created with enhanced features allowing
   curved display. The curvature in the settings is defined as a radius in
   millimeters. A common value for a gaming monitor is 1000 and a setting
-  string for that would be "{\"curvatureRadius\":1000}".
+  string for that would be "{\"curvatureRadius\":1000}". (since SDL 3.6.0)
 
 If this window is being created to be used with an
 [SDL_Renderer](SDL_Renderer), you should not add a graphics API specific

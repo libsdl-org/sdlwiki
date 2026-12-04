@@ -68,7 +68,7 @@ typedef enum SDL_GPUVertexElementFormat
     SDL_GPU_VERTEXELEMENTFORMAT_HALF4,
 
     /* 10-bit Unsigned Normalized */
-    SDL_GPU_VERTEXELEMENTFORMAT_R10G10B10A2_UNORM
+    SDL_GPU_VERTEXELEMENTFORMAT_R10G10B10A2_UNORM /**< Available since SDL 3.6.0 */
 } SDL_GPUVertexElementFormat;
 ```
 

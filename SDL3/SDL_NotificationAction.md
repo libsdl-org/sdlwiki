@@ -34,6 +34,10 @@ User interactions with a notification are reported via events with the type
 Action types: - button: A button with a localized text label, which
 generates feedback when activated.
 
+## Version
+
+This struct is available since SDL 3.6.0.
+
 ## See Also
 
 - [SDL_NotificationEvent](SDL_NotificationEvent)

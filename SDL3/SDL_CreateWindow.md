@@ -56,7 +56,7 @@ prepared to handle a window of any size.
 - [`SDL_WINDOW_MOUSE_CAPTURE`](SDL_WINDOW_MOUSE_CAPTURE): window has mouse
   captured (unrelated to MOUSE_GRABBED)
 - [`SDL_WINDOW_MOUSE_PASSTHROUGH`](SDL_WINDOW_MOUSE_PASSTHROUGH): window is
-  transparent to mouse input
+  transparent to mouse input (since SDL 3.6.0)
 - [`SDL_WINDOW_ALWAYS_ON_TOP`](SDL_WINDOW_ALWAYS_ON_TOP): window should
   always be above others
 - [`SDL_WINDOW_UTILITY`](SDL_WINDOW_UTILITY): window should be treated as a

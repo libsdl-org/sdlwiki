@@ -72,13 +72,16 @@ With the direct3d12 renderer:
 With the metal renderer:
 
 - [`SDL_PROP_TEXTURE_METAL_TEXTURE_POINTER`](SDL_PROP_TEXTURE_METAL_TEXTURE_POINTER):
-  the MTLTexture associated with the texture
+  the MTLTexture associated with the texture (since SDL 3.6.0)
 - [`SDL_PROP_TEXTURE_METAL_TEXTURE_UV_POINTER`](SDL_PROP_TEXTURE_METAL_TEXTURE_UV_POINTER):
-  the MTLTexture associated with the UV plane of an NV12 texture
+  the MTLTexture associated with the UV plane of an NV12 texture (since SDL
+  3.6.0)
 - [`SDL_PROP_TEXTURE_METAL_TEXTURE_U_POINTER`](SDL_PROP_TEXTURE_METAL_TEXTURE_U_POINTER):
   the MTLTexture associated with the U plane of a YUV texture style texture
+  (since SDL 3.6.0)
 - [`SDL_PROP_TEXTURE_METAL_TEXTURE_V_POINTER`](SDL_PROP_TEXTURE_METAL_TEXTURE_V_POINTER):
-  the MTLTexture associated with the V plane of a YUV texture
+  the MTLTexture associated with the V plane of a YUV texture (since SDL
+  3.6.0)
 
 With the vulkan renderer:
 
@@ -88,11 +91,13 @@ With the vulkan renderer:
   YUV style textures it is the VkImage holding the Y plane.
 - [`SDL_PROP_TEXTURE_VULKAN_TEXTURE_UV_NUMBER`](SDL_PROP_TEXTURE_VULKAN_TEXTURE_UV_NUMBER):
   the VkImage associated with the UV plane of an NV12 texture, if it was
-  created with separate planes.
+  created with separate planes. (since SDL 3.6.0)
 - [`SDL_PROP_TEXTURE_VULKAN_TEXTURE_U_NUMBER`](SDL_PROP_TEXTURE_VULKAN_TEXTURE_U_NUMBER):
-  the VkImage associated with the U plane of a YUV texture
+  the VkImage associated with the U plane of a YUV texture (since SDL
+  3.6.0)
 - [`SDL_PROP_TEXTURE_VULKAN_TEXTURE_V_NUMBER`](SDL_PROP_TEXTURE_VULKAN_TEXTURE_V_NUMBER):
-  the VkImage associated with the V plane of a YUV texture
+  the VkImage associated with the V plane of a YUV texture (since SDL
+  3.6.0)
 
 With the opengl renderer:
 

@@ -60,7 +60,7 @@ With the SDL GPU renderer (since SDL 3.4.0):
   [SDL_GPURenderState](SDL_GPURenderState), optional.
 - [`SDL_PROP_RENDERER_CREATE_GPU_SHADERS_DXBC_BOOLEAN`](SDL_PROP_RENDERER_CREATE_GPU_SHADERS_DXBC_BOOLEAN):
   the app is able to provide DXBC shaders to
-  [SDL_GPURenderState](SDL_GPURenderState), optional.
+  [SDL_GPURenderState](SDL_GPURenderState), optional. (since SDL 3.6.0)
 - [`SDL_PROP_RENDERER_CREATE_GPU_SHADERS_DXIL_BOOLEAN`](SDL_PROP_RENDERER_CREATE_GPU_SHADERS_DXIL_BOOLEAN):
   the app is able to provide DXIL shaders to
   [SDL_GPURenderState](SDL_GPURenderState), optional.
@@ -69,19 +69,20 @@ With the SDL GPU renderer (since SDL 3.4.0):
   [SDL_GPURenderState](SDL_GPURenderState), optional.
 - [`SDL_PROP_RENDERER_CREATE_GPU_SHADERS_METALLIB_BOOLEAN`](SDL_PROP_RENDERER_CREATE_GPU_SHADERS_METALLIB_BOOLEAN):
   the app is able to provide metallib shaders to
-  [SDL_GPURenderState](SDL_GPURenderState), optional.
+  [SDL_GPURenderState](SDL_GPURenderState), optional. (since SDL 3.6.0)
 - [`SDL_PROP_RENDERER_CREATE_GPU_SHADERS_PRIVATE_BOOLEAN`](SDL_PROP_RENDERER_CREATE_GPU_SHADERS_PRIVATE_BOOLEAN):
   the app is able to provide shaders for an NDA'd platform to
-  [SDL_GPURenderState](SDL_GPURenderState), optional.
+  [SDL_GPURenderState](SDL_GPURenderState), optional. (since SDL 3.6.0)
 
 With the metal renderer:
 
 - [`SDL_PROP_RENDERER_CREATE_METAL_DEVICE_POINTER`](SDL_PROP_RENDERER_CREATE_METAL_DEVICE_POINTER):
-  the MTLDevice to use with the renderer, optional.
+  the MTLDevice to use with the renderer, optional. (since SDL 3.6.0)
 - [`SDL_PROP_RENDERER_CREATE_METAL_COMMAND_QUEUE_POINTER`](SDL_PROP_RENDERER_CREATE_METAL_COMMAND_QUEUE_POINTER):
   the MTLCommandQueue to use with the renderer, optional. If you set this
   property it will implicitly set (and override)
   [`SDL_PROP_RENDERER_CREATE_METAL_DEVICE_POINTER`](SDL_PROP_RENDERER_CREATE_METAL_DEVICE_POINTER).
+  (since SDL 3.6.0)
 
 With the vulkan renderer:
 

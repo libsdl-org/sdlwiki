@@ -16,7 +16,7 @@ typedef enum SDL_Sandbox
     SDL_SANDBOX_FLATPAK,
     SDL_SANDBOX_SNAP,
     SDL_SANDBOX_MACOS,
-    SDL_SANDBOX_LOMIRI
+    SDL_SANDBOX_LOMIRI      /**< Available since SDL 3.6.0 */
 } SDL_Sandbox;
 ```
 

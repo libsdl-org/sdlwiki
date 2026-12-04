@@ -23,6 +23,10 @@ applicable.
 This hint should be set before the OpenXR loader is loaded. For example,
 creating an OpenXR GPU device will load the OpenXR loader.
 
+## Version
+
+This hint is available since SDL 3.6.0.
+
 ----
 [CategoryAPI](CategoryAPI), [CategoryAPIMacro](CategoryAPIMacro), [CategoryHints](CategoryHints)
 

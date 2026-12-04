@@ -26,7 +26,7 @@ typedef enum SDL_FormFactor {
 
 ## Version
 
-This enum is available since SDL 3.4.0.
+This enum is available since SDL 3.6.0.
 
 ## See Also
 

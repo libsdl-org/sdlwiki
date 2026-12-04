@@ -26,7 +26,7 @@ This hint can be set anytime.
 
 ## Version
 
-This hint is available since SDL 3.4.4.
+This hint is available since SDL 3.6.0.
 
 ----
 [CategoryAPI](CategoryAPI), [CategoryAPIMacro](CategoryAPIMacro), [CategoryHints](CategoryHints)

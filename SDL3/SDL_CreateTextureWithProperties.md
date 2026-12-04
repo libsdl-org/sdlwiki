@@ -93,19 +93,19 @@ With the metal renderer:
   texture from an existing pixel buffer.
 - [`SDL_PROP_TEXTURE_CREATE_METAL_TEXTURE_POINTER`](SDL_PROP_TEXTURE_CREATE_METAL_TEXTURE_POINTER):
   the MTLTexture associated with the texture, if you want to wrap an
-  existing texture.
+  existing texture. (since SDL 3.6.0)
 - [`SDL_PROP_TEXTURE_CREATE_METAL_TEXTURE_UV_POINTER`](SDL_PROP_TEXTURE_CREATE_METAL_TEXTURE_UV_POINTER):
   the MTLTexture associated with the UV plane of an NV12 texture, if you
-  want to wrap an existing texture.
+  want to wrap an existing texture. (since SDL 3.6.0)
 - [`SDL_PROP_TEXTURE_CREATE_METAL_TEXTURE_U_POINTER`](SDL_PROP_TEXTURE_CREATE_METAL_TEXTURE_U_POINTER):
   the MTLTexture associated with the U plane of a YUV texture, if you want
-  to wrap an existing texture.
+  to wrap an existing texture. (since SDL 3.6.0)
 - [`SDL_PROP_TEXTURE_CREATE_METAL_TEXTURE_V_POINTER`](SDL_PROP_TEXTURE_CREATE_METAL_TEXTURE_V_POINTER):
   the MTLTexture associated with the V plane of a YUV texture, if you want
-  to wrap an existing texture.
+  to wrap an existing texture. (since SDL 3.6.0)
 - [`SDL_PROP_TEXTURE_CREATE_METAL_TEXTURE_USAGE_NUMBER`](SDL_PROP_TEXTURE_CREATE_METAL_TEXTURE_USAGE_NUMBER):
   any additional MTLTextureUsage that this texture should have, defaults to
-  0.
+  0. (since SDL 3.6.0)
 
 With the opengl renderer:
 
@@ -146,19 +146,20 @@ With the vulkan renderer:
   VkImage holding the Y plane.
 - [`SDL_PROP_TEXTURE_CREATE_VULKAN_TEXTURE_UV_NUMBER`](SDL_PROP_TEXTURE_CREATE_VULKAN_TEXTURE_UV_NUMBER):
   the VkImage associated with the UV plane of an NV12 texture, if you want
-  to wrap an existing texture.
+  to wrap an existing texture. (since SDL 3.6.0)
 - [`SDL_PROP_TEXTURE_CREATE_VULKAN_TEXTURE_U_NUMBER`](SDL_PROP_TEXTURE_CREATE_VULKAN_TEXTURE_U_NUMBER):
   the VkImage associated with the U plane of a YUV texture, if you want to
-  wrap an existing texture.
+  wrap an existing texture. (since SDL 3.6.0)
 - [`SDL_PROP_TEXTURE_CREATE_VULKAN_TEXTURE_V_NUMBER`](SDL_PROP_TEXTURE_CREATE_VULKAN_TEXTURE_V_NUMBER):
   the VkImage associated with the V plane of a YUV texture, if you want to
-  wrap an existing texture.
+  wrap an existing texture. (since SDL 3.6.0)
 - [`SDL_PROP_TEXTURE_CREATE_VULKAN_LAYOUT_NUMBER`](SDL_PROP_TEXTURE_CREATE_VULKAN_LAYOUT_NUMBER):
   the VkImageLayout for the VkImage, defaults to
   VK_IMAGE_LAYOUT_SHADER_READ_ONLY_OPTIMAL.
 - [`SDL_PROP_TEXTURE_CREATE_VULKAN_USAGE_NUMBER`](SDL_PROP_TEXTURE_CREATE_VULKAN_USAGE_NUMBER):
   additional VK_IMAGE_USAGE bits that should be used when creating the
   texture. VkImage, defaults to VK_IMAGE_LAYOUT_SHADER_READ_ONLY_OPTIMAL.
+  (since SDL 3.6.0)
 - [`SDL_PROP_TEXTURE_CREATE_VULKAN_ANDROID_HARDWARE_BUFFER_POINTER`](SDL_PROP_TEXTURE_CREATE_VULKAN_ANDROID_HARDWARE_BUFFER_POINTER):
   the AHardwareBuffer to sample from, if you want to use an existing
   Android hardware buffer as the texture. You must use
@@ -167,7 +168,7 @@ With the vulkan renderer:
   render target. If the Android buffer contents change, you must recreate
   the texture to pick up the changes. The texture holds a reference to the
   buffer, so you can release your own reference once the texture has been
-  created.
+  created. (since SDL 3.6.0)
 
 With the GPU renderer:
 
