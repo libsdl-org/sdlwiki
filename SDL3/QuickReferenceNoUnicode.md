@@ -1179,11 +1179,14 @@ bool SDL_GetTrayEntryChecked(SDL_TrayEntry *entry);                             
 void SDL_SetTrayEntryEnabled(SDL_TrayEntry *entry, bool enabled);                                                 // Sets whether or not an entry is enabled.
 bool SDL_GetTrayEntryEnabled(SDL_TrayEntry *entry);                                                               // Gets whether or not an entry is enabled.
 void SDL_SetTrayEntryCallback(SDL_TrayEntry *entry, SDL_TrayCallback callback, void *userdata);                   // Sets a callback to be invoked when the entry is selected.
+void SDL_SetTrayMenuShownCallback(SDL_TrayMenu *menu, SDL_TrayMenuShownCallback callback, void *userdata);        // Sets a callback to be invoked when the menu is shown or hidden.
 void SDL_ClickTrayEntry(SDL_TrayEntry *entry);                                                                    // Simulate a click on a tray entry.
 void SDL_DestroyTray(SDL_Tray *tray);                                                                             // Destroys a tray object.
 SDL_TrayMenu * SDL_GetTrayEntryParent(SDL_TrayEntry *entry);                                                      // Gets the menu containing a certain tray entry.
 SDL_TrayEntry * SDL_GetTrayMenuParentEntry(SDL_TrayMenu *menu);                                                   // Gets the entry for which the menu is a submenu, if the current menu is a submenu.
 SDL_Tray * SDL_GetTrayMenuParentTray(SDL_TrayMenu *menu);                                                         // Gets the tray for which this menu is the first-level menu, if the current menu isn't a submenu.
+bool SDL_SetTrayVisible(SDL_Tray *tray, bool visible);                                                            // Show or hide a tray icon.
+bool SDL_GetTrayVisible(SDL_Tray *tray);                                                                          // Get whether a tray icon is visible.
 void SDL_UpdateTrays(void);                                                                                       // Update the trays.
 
 // XXX    XX   XXXXXX   XXXXXXXX  XX  XXXXXXX  XX   XXXXXX   XXXXX   XXXXXXXX  XX   XXXXXX   XXX    XX
