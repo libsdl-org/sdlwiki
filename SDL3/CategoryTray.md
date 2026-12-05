@@ -27,6 +27,7 @@ these pieces.
 - [SDL_GetTrayMenuParentEntry](SDL_GetTrayMenuParentEntry)
 - [SDL_GetTrayMenuParentTray](SDL_GetTrayMenuParentTray)
 - [SDL_GetTraySubmenu](SDL_GetTraySubmenu)
+- [SDL_GetTrayVisible](SDL_GetTrayVisible)
 - [SDL_InsertTrayEntryAt](SDL_InsertTrayEntryAt)
 - [SDL_RemoveTrayEntry](SDL_RemoveTrayEntry)
 - [SDL_SetTrayEntryCallback](SDL_SetTrayEntryCallback)
@@ -34,7 +35,9 @@ these pieces.
 - [SDL_SetTrayEntryEnabled](SDL_SetTrayEntryEnabled)
 - [SDL_SetTrayEntryLabel](SDL_SetTrayEntryLabel)
 - [SDL_SetTrayIcon](SDL_SetTrayIcon)
+- [SDL_SetTrayMenuShownCallback](SDL_SetTrayMenuShownCallback)
 - [SDL_SetTrayTooltip](SDL_SetTrayTooltip)
+- [SDL_SetTrayVisible](SDL_SetTrayVisible)
 - [SDL_UpdateTrays](SDL_UpdateTrays)
 <!-- END CATEGORY LIST -->
 
@@ -48,6 +51,7 @@ these pieces.
 - [SDL_TrayEntry](SDL_TrayEntry)
 - [SDL_TrayEntryFlags](SDL_TrayEntryFlags)
 - [SDL_TrayMenu](SDL_TrayMenu)
+- [SDL_TrayMenuShownCallback](SDL_TrayMenuShownCallback)
 <!-- END CATEGORY LIST -->
 
 ## Structs

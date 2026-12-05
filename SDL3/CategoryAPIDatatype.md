@@ -133,6 +133,7 @@ look at the Datatypes section [in a specific category](APIByCategory) instead.
 - [SDL_TrayEntry](SDL_TrayEntry)
 - [SDL_TrayEntryFlags](SDL_TrayEntryFlags)
 - [SDL_TrayMenu](SDL_TrayMenu)
+- [SDL_TrayMenuShownCallback](SDL_TrayMenuShownCallback)
 - [SDL_Window](SDL_Window)
 - [SDL_WindowFlags](SDL_WindowFlags)
 - [SDL_WindowID](SDL_WindowID)
