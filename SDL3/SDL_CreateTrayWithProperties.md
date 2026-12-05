@@ -43,28 +43,27 @@ These are the supported properties:
   encoding. Not supported on all platforms. May be NULL.
 - [`SDL_PROP_TRAY_CREATE_USERDATA_POINTER`](SDL_PROP_TRAY_CREATE_USERDATA_POINTER):
   an optional pointer to associate with the tray, which will be passed to
-  click callbacks. May be NULL.
-- [`SDL_PROP_TRAY_CREATE_LEFTCLICK_CALLBACK_POINTER`](SDL_PROP_TRAY_CREATE_LEFTCLICK_CALLBACK_POINTER):
-  an [SDL_TrayClickCallback](SDL_TrayClickCallback) to be invoked when the
-  tray icon is left-clicked. Not supported on all platforms. The callback
-  should return true to show the default menu, or false to skip showing it.
-  May be NULL. On Linux, this will only run when the "Activate" signal is
-  sent from the SNI host to the client. This does not occur when a tray
-  menu is registered.
-- [`SDL_PROP_TRAY_CREATE_RIGHTCLICK_CALLBACK_POINTER`](SDL_PROP_TRAY_CREATE_RIGHTCLICK_CALLBACK_POINTER):
-  an [SDL_TrayClickCallback](SDL_TrayClickCallback) to be invoked when the
-  tray icon is right-clicked. Not supported on all platforms. The callback
-  should return true to show the default menu, or false to skip showing it.
-  May be NULL. On Linux, this will only run when the "ContextMenu" signal
-  is sent from the SNI host to the client. This does not usually occur when
-  a tray menu is registered; use
-  [SDL_SetTrayMenuShownCallback](SDL_SetTrayMenuShownCallback)() to be
-  notified when the menu is shown.
-- [`SDL_PROP_TRAY_CREATE_MIDDLECLICK_CALLBACK_POINTER`](SDL_PROP_TRAY_CREATE_MIDDLECLICK_CALLBACK_POINTER):
-  an [SDL_TrayClickCallback](SDL_TrayClickCallback) to be invoked when the
-  tray icon is middle-clicked. Not supported on all platforms. May be NULL.
-  On Linux, this is only sent when the "SecondaryActivate" signal is sent
-  from the SNI host to the client.
+  activate callbacks. May be NULL.
+- [`SDL_PROP_TRAY_CREATE_ACTIVATE_CALLBACK_POINTER`](SDL_PROP_TRAY_CREATE_ACTIVATE_CALLBACK_POINTER):
+  an [SDL_TrayActivateCallback](SDL_TrayActivateCallback) to be invoked
+  when the tray icon is activated, usually by a left click or by selecting
+  it with the keyboard. If this is set, the tray menu is not shown on
+  activation. May be NULL.
+- [`SDL_PROP_TRAY_CREATE_CONTEXT_MENU_CALLBACK_POINTER`](SDL_PROP_TRAY_CREATE_CONTEXT_MENU_CALLBACK_POINTER):
+  an [SDL_TrayActivateCallback](SDL_TrayActivateCallback) to be invoked
+  when the context menu for the tray icon is requested, usually by a right
+  click. If this is set, the tray menu is not shown on this request. May be
+  NULL. On Linux, the desktop environment usually shows the tray menu
+  itself and doesn't make this request when a tray menu is set.
+- [`SDL_PROP_TRAY_CREATE_SECONDARY_ACTIVATE_CALLBACK_POINTER`](SDL_PROP_TRAY_CREATE_SECONDARY_ACTIVATE_CALLBACK_POINTER):
+  an [SDL_TrayActivateCallback](SDL_TrayActivateCallback) to be invoked
+  when the tray icon gets a secondary activation, usually by a middle
+  click. May be NULL.
+
+When a tray menu is set and there is no callback for an activation or
+context menu request, the tray menu will be shown. You can use
+[SDL_SetTrayMenuOpenCallback](SDL_SetTrayMenuOpenCallback)() to be notified
+when a menu is opened.
 
 ## Thread Safety
 

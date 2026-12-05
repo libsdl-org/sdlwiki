@@ -1164,6 +1164,7 @@ void SDL_ShowFileDialogWithProperties(SDL_FileDialogType type, SDL_DialogFileCal
 SDL_Tray * SDL_CreateTray(SDL_Surface *icon, const char *tooltip);                                                // Create an icon to be placed in the operating system's tray, or equivalent.
 SDL_Tray * SDL_CreateTrayWithProperties(SDL_PropertiesID props);                                                  // Create an icon to be placed in the operating system's tray, or equivalent.
 void SDL_SetTrayIcon(SDL_Tray *tray, SDL_Surface *icon);                                                          // Updates the system tray icon's icon.
+bool SDL_GetTrayIconRect(SDL_Tray *tray, SDL_Rect *rect);                                                         // Get the area of a tray icon in global screen coordinates.
 void SDL_SetTrayTooltip(SDL_Tray *tray, const char *tooltip);                                                     // Updates the system tray icon's tooltip.
 SDL_TrayMenu * SDL_CreateTrayMenu(SDL_Tray *tray);                                                                // Create a menu for a system tray.
 SDL_TrayMenu * SDL_CreateTraySubmenu(SDL_TrayEntry *entry);                                                       // Create a submenu for a system tray entry.
@@ -1179,7 +1180,7 @@ bool SDL_GetTrayEntryChecked(SDL_TrayEntry *entry);                             
 void SDL_SetTrayEntryEnabled(SDL_TrayEntry *entry, bool enabled);                                                 // Sets whether or not an entry is enabled.
 bool SDL_GetTrayEntryEnabled(SDL_TrayEntry *entry);                                                               // Gets whether or not an entry is enabled.
 void SDL_SetTrayEntryCallback(SDL_TrayEntry *entry, SDL_TrayCallback callback, void *userdata);                   // Sets a callback to be invoked when the entry is selected.
-void SDL_SetTrayMenuShownCallback(SDL_TrayMenu *menu, SDL_TrayMenuShownCallback callback, void *userdata);        // Sets a callback to be invoked when the menu is shown or hidden.
+bool SDL_SetTrayMenuOpenCallback(SDL_TrayMenu *menu, SDL_TrayMenuOpenCallback callback, void *userdata);          // Sets a callback to be invoked when the menu is opened or closed.
 void SDL_ClickTrayEntry(SDL_TrayEntry *entry);                                                                    // Simulate a click on a tray entry.
 void SDL_DestroyTray(SDL_Tray *tray);                                                                             // Destroys a tray object.
 SDL_TrayMenu * SDL_GetTrayEntryParent(SDL_TrayEntry *entry);                                                      // Gets the menu containing a certain tray entry.
@@ -1187,6 +1188,7 @@ SDL_TrayEntry * SDL_GetTrayMenuParentEntry(SDL_TrayMenu *menu);                 
 SDL_Tray * SDL_GetTrayMenuParentTray(SDL_TrayMenu *menu);                                                         // Gets the tray for which this menu is the first-level menu, if the current menu isn't a submenu.
 bool SDL_SetTrayVisible(SDL_Tray *tray, bool visible);                                                            // Show or hide a tray icon.
 bool SDL_GetTrayVisible(SDL_Tray *tray);                                                                          // Get whether a tray icon is visible.
+bool SDL_ShowTrayMenu(SDL_Tray *tray, const SDL_FPoint *position);                                                // Show the tray menu.
 void SDL_UpdateTrays(void);                                                                                       // Update the trays.
 
 // XXX    XX   XXXXXX   XXXXXXXX  XX  XXXXXXX  XX   XXXXXX   XXXXX   XXXXXXXX  XX   XXXXXX   XXX    XX
