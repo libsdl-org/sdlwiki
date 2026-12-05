@@ -24,7 +24,7 @@ accidents.
 To use:
 
 ```c
-do { SomethingOnce(); } while (SDL_NULL_WHILE_LOOP_CONDITION (0));
+do { SomethingOnce(); } while (SDL_NULL_WHILE_LOOP_CONDITION);
 ```
 
 ## Version
