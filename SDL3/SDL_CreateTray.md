@@ -33,7 +33,9 @@ You should set the
 [SDL_PROP_APP_METADATA_IDENTIFIER_STRING](SDL_PROP_APP_METADATA_IDENTIFIER_STRING)
 property to ensure correct behaviour on some platforms like Linux.
 
-Using tray icons require the video subsystem.
+If you add alternate images to the icon with
+[SDL_AddSurfaceAlternateImage](SDL_AddSurfaceAlternateImage)(), SDL will
+use the size closest to the one requested by the system.
 
 ## Thread Safety
 
@@ -100,6 +102,7 @@ int main(int argc, char *argv[])
 
 ## See Also
 
+- [SDL_AddSurfaceAlternateImage](SDL_AddSurfaceAlternateImage)
 - [SDL_CreateTrayWithProperties](SDL_CreateTrayWithProperties)
 - [SDL_CreateTrayMenu](SDL_CreateTrayMenu)
 - [SDL_GetTrayMenu](SDL_GetTrayMenu)

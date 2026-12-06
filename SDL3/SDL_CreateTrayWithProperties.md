@@ -32,12 +32,13 @@ You should set the
 [SDL_PROP_APP_METADATA_IDENTIFIER_STRING](SDL_PROP_APP_METADATA_IDENTIFIER_STRING)
 property to ensure correct behaviour on some platforms like Linux.
 
-Using tray icons require the video subsystem.
-
 These are the supported properties:
 
 - [`SDL_PROP_TRAY_CREATE_ICON_POINTER`](SDL_PROP_TRAY_CREATE_ICON_POINTER):
   an [SDL_Surface](SDL_Surface) to be used as the tray icon. May be NULL.
+  If you add alternate images to the icon with
+  [SDL_AddSurfaceAlternateImage](SDL_AddSurfaceAlternateImage)(), SDL will
+  use the size closest to the one requested by the system.
 - [`SDL_PROP_TRAY_CREATE_TOOLTIP_STRING`](SDL_PROP_TRAY_CREATE_TOOLTIP_STRING):
   a tooltip to be displayed when the mouse hovers the icon in UTF-8
   encoding. Not supported on all platforms. May be NULL.

@@ -19,6 +19,12 @@ void SDL_SetTrayIcon(SDL_Tray *tray, SDL_Surface *icon);
 | [SDL_Tray](SDL_Tray) *       | **tray** | the tray icon to be updated. |
 | [SDL_Surface](SDL_Surface) * | **icon** | the new icon. May be NULL.   |
 
+## Remarks
+
+If you add alternate images to the icon with
+[SDL_AddSurfaceAlternateImage](SDL_AddSurfaceAlternateImage)(), SDL will
+use the size closest to the one requested by the system.
+
 ## Thread Safety
 
 This function should be called on the thread that created the tray.
@@ -29,6 +35,7 @@ This function is available since SDL 3.2.0.
 
 ## See Also
 
+- [SDL_AddSurfaceAlternateImage](SDL_AddSurfaceAlternateImage)
 - [SDL_CreateTray](SDL_CreateTray)
 
 ----
