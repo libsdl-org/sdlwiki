@@ -30,7 +30,10 @@ feel like it clutters their interface.
 
 You should set the
 [SDL_PROP_APP_METADATA_IDENTIFIER_STRING](SDL_PROP_APP_METADATA_IDENTIFIER_STRING)
-property to ensure correct behaviour on some platforms like Linux.
+property to ensure correct behaviour on some platforms like Linux. Some
+desktop environments also show
+[SDL_PROP_APP_METADATA_NAME_STRING](SDL_PROP_APP_METADATA_NAME_STRING) as
+the name of the tray icon.
 
 These are the supported properties:
 
