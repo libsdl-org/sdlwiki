@@ -227,7 +227,7 @@ Support was removed in SDL 2.0.2. SDL 1.2 still supports BeOS. Haiku, a modern o
 
 Support was removed in SDL 2.0. SDL 1.2 still supports Mac OS Classic.
 
-### Windows 95/98/ME
+### Windows 95/98/ME/NT/2000
 
 Support was removed in SDL 2.0 (Windows XP and later are supported). SDL 1.2 still supports Win9x.
 
