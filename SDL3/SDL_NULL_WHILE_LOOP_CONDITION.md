@@ -14,9 +14,6 @@ Defined in [<SDL3/SDL_assert.h>](https://github.com/libsdl-org/SDL/blob/main/inc
 
 ## Remarks
 
-Visual Studio with really aggressive warnings enabled needs this to avoid
-compiler complaints.
-
 the `do {} while (0);` trick is useful for wrapping code in a macro that
 may or may not be a single statement, to avoid various C language
 accidents.
