@@ -22,8 +22,8 @@ When GCMouse is disabled, SDL will use standard Cocoa mouse events.
 
 The variable can be set to the following values:
 
-- "0": GCMouse won't be used.
-- "1": GCMouse will be used if available. (default)
+- "0": GCMouse won't be used. (default)
+- "1": GCMouse will be used if available.
 
 This hint needs to be set before [SDL_Init](SDL_Init)().
 
