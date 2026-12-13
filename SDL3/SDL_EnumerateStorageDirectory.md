@@ -40,7 +40,7 @@ means a callback returned [SDL_ENUM_SUCCESS](SDL_ENUM_SUCCESS) to halt
 enumeration, or all directory entries were enumerated.
 
 If `path` is NULL, this is treated as a request to enumerate the root of
-the storage container's tree. An empty string also works for this.
+the storage container's tree. An empty string or "/" also works for this.
 
 ## Version
 

@@ -47,7 +47,7 @@ convenience, but if `count` is non-NULL, on return it will contain the
 number of items in the array, not counting the NULL terminator.
 
 If `path` is NULL, this is treated as a request to enumerate the root of
-the storage container's tree. An empty string also works for this.
+the storage container's tree. An empty string or "/" also works for this.
 
 ## Thread Safety
 
