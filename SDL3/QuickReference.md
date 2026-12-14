@@ -1357,6 +1357,8 @@ char const * const * SDL_Vulkan_GetInstanceExtensions(Uint32 *count);           
 bool SDL_Vulkan_CreateSurface(SDL_Window *window, VkInstance instance, const struct VkAllocationCallbacks *allocator, VkSurfaceKHR *surface);  // Create a Vulkan rendering surface for a window.
 void SDL_Vulkan_DestroySurface(VkInstance instance, VkSurfaceKHR surface, const struct VkAllocationCallbacks *allocator);                      // Destroy the Vulkan rendering surface of a window.
 bool SDL_Vulkan_GetPresentationSupport(VkInstance instance, VkPhysicalDevice physicalDevice, Uint32 queueFamilyIndex);                         // Query support for presentation via a given physical device and queue family.
+Uint32 SDL_Vulkan_GetVkFormatFromPixelFormat(SDL_PixelFormat format);                                                                          // Get the Vulkan format corresponding to an SDL pixel format.
+SDL_PixelFormat SDL_Vulkan_GetPixelFormatFromVkFormat(Uint32 format);                                                                          // Get the SDL pixel format corresponding to a Vulkan format.
 
 // ███╗   ███╗ ███████╗ ████████╗  █████╗  ██╗
 // ████╗ ████║ ██╔════╝ ╚══██╔══╝ ██╔══██╗ ██║
