@@ -28,10 +28,11 @@ a minimal set of features. The requested API version influences how the
 feature_list is processed by SDL. When requesting API version 1.0, the
 feature_list is ignored. Only the vulkan_10_physical_device_features and
 the extension lists are used. When requesting API version 1.1, the
-feature_list is scanned for feature structures introduced in Vulkan 1.1.
-When requesting Vulkan 1.2 or higher, the feature_list is additionally
-scanned for compound feature structs such as
-VkPhysicalDeviceVulkan11Features. The device and instance extension lists,
+feature_list is scanned for VkPhysicalDeviceVulkan11Features and feature
+structures introduced in Vulkan 1.1. When requesting Vulkan 1.2 or higher,
+the feature_list is additionally scanned for
+VkPhysicalDeviceVulkan12Features and, for 1.3 or higher,
+VkPhysicalDeviceVulkan13Features. The device and instance extension lists,
 as well as vulkan_10_physical_device_features, are always processed.
 
 ## Version
