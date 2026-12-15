@@ -36,8 +36,8 @@ conversion.
 
 This function isn't strictly required; if you call
 [SDL_OpenCamera](SDL_OpenCamera) with a NULL spec, SDL will choose a native
-format for you, and if you instead specify a desired format, it will
-transparently convert to the requested format on your behalf.
+format for you, and if you instead specify a desired format, SDL will
+attempt to transparently convert to the requested format on your behalf.
 
 If `count` is not NULL, it will be filled with the number of elements in
 the returned array.
