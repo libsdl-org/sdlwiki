@@ -166,6 +166,12 @@ typedef enum SDL_EventType
     SDL_EVENT_PINCH_FIRST = SDL_EVENT_PINCH_BEGIN,
     SDL_EVENT_PINCH_LAST = SDL_EVENT_PINCH_END,
 
+    /* Hold events */
+    SDL_EVENT_HOLD_BEGIN = 0x720, /**< Hold gesture started */
+    SDL_EVENT_HOLD_END,           /**< Hold gesture ended */
+    SDL_EVENT_HOLD_FIRST = SDL_EVENT_HOLD_BEGIN,
+    SDL_EVENT_HOLD_LAST = SDL_EVENT_HOLD_END,
+
     /* 0x800, 0x801, and 0x802 were the Gesture events from SDL2. Do not reuse these values! sdl2-compat needs them! */
 
     /* Clipboard events */

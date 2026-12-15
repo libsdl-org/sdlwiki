@@ -26,6 +26,13 @@ typedef struct SDL_MouseWheelEvent
 } SDL_MouseWheelEvent;
 ```
 
+## Remarks
+
+An [SDL_EVENT_MOUSE_WHEEL](SDL_EVENT_MOUSE_WHEEL) event with 0.0 for the x
+and y values indicates a stop or "lift-off" event (e.g. a scroll ending due
+to fingers being lifted from a trackpad), which can be treated as a signal
+to begin kinetic scrolling.
+
 ## Version
 
 This struct is available since SDL 3.2.0.
