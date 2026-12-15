@@ -83,6 +83,7 @@ system.
 - [SDL_GamepadDeviceEvent](SDL_GamepadDeviceEvent)
 - [SDL_GamepadSensorEvent](SDL_GamepadSensorEvent)
 - [SDL_GamepadTouchpadEvent](SDL_GamepadTouchpadEvent)
+- [SDL_HoldFingerEvent](SDL_HoldFingerEvent)
 - [SDL_JoyAxisEvent](SDL_JoyAxisEvent)
 - [SDL_JoyBallEvent](SDL_JoyBallEvent)
 - [SDL_JoyBatteryEvent](SDL_JoyBatteryEvent)

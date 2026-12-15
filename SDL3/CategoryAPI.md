@@ -1668,6 +1668,7 @@ probably want to look at the [API by category](APIByCategory) instead.
 - [SDL_HapticPeriodic](SDL_HapticPeriodic)
 - [SDL_HapticRamp](SDL_HapticRamp)
 - [SDL_hid_device_info](SDL_hid_device_info)
+- [SDL_HoldFingerEvent](SDL_HoldFingerEvent)
 - [SDL_InitState](SDL_InitState)
 - [SDL_IOStreamInterface](SDL_IOStreamInterface)
 - [SDL_JoyAxisEvent](SDL_JoyAxisEvent)
