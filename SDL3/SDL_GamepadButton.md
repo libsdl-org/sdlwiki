@@ -51,14 +51,25 @@ Switch controllers, this would be B/A/Y/X, for GameCube controllers this
 would be A/X/B/Y, for PlayStation controllers this would be
 Cross/Circle/Square/Triangle.
 
+Gamepads which use a Sega Genesis-style layout (3 button or 6-button both)
+should map the bottom (or only) row to South, East, and Right Trigger, and
+the top row to West, North, and Right Button. L and R, if present, should
+be mapped to Left Button and Left Trigger respectively.
+
 For controllers that don't use a diamond pattern for the face buttons, the
 south/east/west/north buttons indicate the buttons labeled A, B, C, D, or
 1, 2, 3, 4, or for controllers that aren't labeled, they are the primary,
 secondary, etc. buttons.
 
 The activate action is often the south button and the cancel action is
-often the east button, but in some regions this is reversed, so your game
-should allow remapping actions based on user preferences.
+often the east button, but in some regions and on some gamepads this is
+reversed, so your game should allow remapping actions based on user
+preferences, and you should check the gamepad type and region for the
+default mapping.
+
+On some controllers, what would conventionally be considered buttons are
+instead considered axes by SDL, such as the R and C buttons on the genesis
+controller, or the ZL and ZR buttons on the Switch Pro controller.
 
 You can query the labels for the face buttons using
 [SDL_GetGamepadButtonLabel](SDL_GetGamepadButtonLabel)()

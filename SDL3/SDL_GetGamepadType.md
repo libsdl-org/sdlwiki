@@ -34,6 +34,7 @@ This function is available since SDL 3.2.0.
 ## See Also
 
 - [SDL_GetGamepadTypeForID](SDL_GetGamepadTypeForID)
+- [SDL_GetGamepadStringForType](SDL_GetGamepadStringForType)
 
 ----
 [CategoryAPI](CategoryAPI), [CategoryAPIFunction](CategoryAPIFunction), [CategoryGamepad](CategoryGamepad)

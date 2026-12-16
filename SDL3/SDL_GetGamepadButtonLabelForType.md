@@ -23,7 +23,8 @@ SDL_GamepadButtonLabel SDL_GetGamepadButtonLabelForType(SDL_GamepadType type, SD
 
 ([SDL_GamepadButtonLabel](SDL_GamepadButtonLabel)) Returns the
 [SDL_GamepadButtonLabel](SDL_GamepadButtonLabel) enum corresponding to the
-button label.
+button label, or
+[SDL_GAMEPAD_BUTTON_LABEL_UNKNOWN](SDL_GAMEPAD_BUTTON_LABEL_UNKNOWN).
 
 ## Thread Safety
 
