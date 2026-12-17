@@ -11,15 +11,15 @@ Defined in [<SDL3/SDL_gpu.h>](https://github.com/libsdl-org/SDL/blob/main/includ
 ```c
 SDL_GPUComputePass * SDL_BeginGPUComputePass2(
     SDL_GPUCommandBuffer *command_buffer,
-    SDL_GPUComputePassInfo *compute_pass_info);
+    const SDL_GPUComputePassInfo *compute_pass_info);
 ```
 
 ## Function Parameters
 
-|                                                    |                       |                                                    |
-| -------------------------------------------------- | --------------------- | -------------------------------------------------- |
-| [SDL_GPUCommandBuffer](SDL_GPUCommandBuffer) *     | **command_buffer**    | a command buffer.                                  |
-| [SDL_GPUComputePassInfo](SDL_GPUComputePassInfo) * | **compute_pass_info** | a struct describing the state of the compute pass. |
+|                                                          |                       |                                                    |
+| -------------------------------------------------------- | --------------------- | -------------------------------------------------- |
+| [SDL_GPUCommandBuffer](SDL_GPUCommandBuffer) *           | **command_buffer**    | a command buffer.                                  |
+| const [SDL_GPUComputePassInfo](SDL_GPUComputePassInfo) * | **compute_pass_info** | a struct describing the state of the compute pass. |
 
 ## Return Value
 

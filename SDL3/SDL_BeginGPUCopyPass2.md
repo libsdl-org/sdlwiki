@@ -11,15 +11,15 @@ Defined in [<SDL3/SDL_gpu.h>](https://github.com/libsdl-org/SDL/blob/main/includ
 ```c
 SDL_GPUCopyPass * SDL_BeginGPUCopyPass2(
     SDL_GPUCommandBuffer *command_buffer,
-    SDL_GPUCopyPassInfo *copy_pass_info);
+    const SDL_GPUCopyPassInfo *copy_pass_info);
 ```
 
 ## Function Parameters
 
-|                                                |                    |                                                 |
-| ---------------------------------------------- | ------------------ | ----------------------------------------------- |
-| [SDL_GPUCommandBuffer](SDL_GPUCommandBuffer) * | **command_buffer** | a command buffer.                               |
-| [SDL_GPUCopyPassInfo](SDL_GPUCopyPassInfo) *   | **copy_pass_info** | a struct describing the state of the copy pass. |
+|                                                    |                    |                                                 |
+| -------------------------------------------------- | ------------------ | ----------------------------------------------- |
+| [SDL_GPUCommandBuffer](SDL_GPUCommandBuffer) *     | **command_buffer** | a command buffer.                               |
+| const [SDL_GPUCopyPassInfo](SDL_GPUCopyPassInfo) * | **copy_pass_info** | a struct describing the state of the copy pass. |
 
 ## Return Value
 
