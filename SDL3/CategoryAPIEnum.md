@@ -53,6 +53,7 @@ might be easier to look at the Enums section [in a specific category](APIByCateg
 - [SDL_GPUFrontFace](SDL_GPUFrontFace)
 - [SDL_GPUIndexElementSize](SDL_GPUIndexElementSize)
 - [SDL_GPULoadOp](SDL_GPULoadOp)
+- [SDL_GPUOcclusionQueryType](SDL_GPUOcclusionQueryType)
 - [SDL_GPUPresentMode](SDL_GPUPresentMode)
 - [SDL_GPUPrimitiveType](SDL_GPUPrimitiveType)
 - [SDL_GPUSampleCount](SDL_GPUSampleCount)
