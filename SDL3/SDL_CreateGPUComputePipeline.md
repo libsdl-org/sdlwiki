@@ -150,8 +150,8 @@ ByteAddressBuffer StorageBufferBoundToSlot1 : register( t5, space0 );
 RWTexture2D RWStorageTextureBoundToSlot0 : register( u0, space1 );
 RWTexture2D RWStorageTextureBoundToSlot1 : register( u1, space1 );
 // Any read-write storage buffers come next in the `u` register set in space1, in SDL bind slot order
-RWByteAddressBuffer RWStorageTextureBoundToSlot0 : register( u2, space1 );
-RWByteAddressBuffer RWStorageTextureBoundToSlot1 : register( u3, space1 );
+RWByteAddressBuffer RWStorageBufferBoundToSlot0 : register( u2, space1 );
+RWByteAddressBuffer RWStorageBufferBoundToSlot0 : register( u3, space1 );
 // Any uniform buffers are in the `b` register set in space2, in SDL slot order
 cbuffer UniformDataBoundToSlot0 : register( b0, space2 ) { ... };
 cbuffer UniformDataBoundToSlot1 : register( b1, space2 ) { ... };

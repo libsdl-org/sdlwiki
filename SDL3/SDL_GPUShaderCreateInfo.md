@@ -34,6 +34,7 @@ This struct is available since SDL 3.2.0.
 - [SDL_CreateGPUShader](SDL_CreateGPUShader)
 - [SDL_GPUShaderFormat](SDL_GPUShaderFormat)
 - [SDL_GPUShaderStage](SDL_GPUShaderStage)
+- [SDL_GPUShaderCreateInfo2](SDL_GPUShaderCreateInfo2)
 
 ----
 [CategoryAPI](CategoryAPI), [CategoryAPIStruct](CategoryAPIStruct), [CategoryGPU](CategoryGPU)

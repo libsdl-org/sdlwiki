@@ -55,6 +55,7 @@ This function is available since SDL 3.2.0.
 ## See Also
 
 - [SDL_EndGPURenderPass](SDL_EndGPURenderPass)
+- [SDL_BeginGPURenderPass2](SDL_BeginGPURenderPass2)
 
 
 ## D3D12 Warnings

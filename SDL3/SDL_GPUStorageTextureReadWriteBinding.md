@@ -28,6 +28,8 @@ This struct is available since SDL 3.2.0.
 ## See Also
 
 - [SDL_BeginGPUComputePass](SDL_BeginGPUComputePass)
+- [SDL_BeginGPUComputePass2](SDL_BeginGPUComputePass2)
+- [SDL_BeginGPURenderPass2](SDL_BeginGPURenderPass2)
 
 ----
 [CategoryAPI](CategoryAPI), [CategoryAPIStruct](CategoryAPIStruct), [CategoryGPU](CategoryGPU)

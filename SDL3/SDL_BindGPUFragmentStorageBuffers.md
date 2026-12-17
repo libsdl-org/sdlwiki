@@ -1,6 +1,6 @@
 # SDL_BindGPUFragmentStorageBuffers
 
-Binds storage buffers for use on the fragment shader.
+Binds readonly storage buffers for use on the fragment shader.
 
 ## Header File
 

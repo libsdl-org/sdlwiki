@@ -1,6 +1,6 @@
 # SDL_BindGPUVertexStorageBuffers
 
-Binds storage buffers for use on the vertex shader.
+Binds readonly storage buffers for use on the vertex shader.
 
 ## Header File
 

@@ -1,6 +1,6 @@
 # SDL_BindGPUFragmentStorageTextures
 
-Binds storage textures for use on the fragment shader.
+Binds readonly storage textures for use on the fragment shader.
 
 ## Header File
 

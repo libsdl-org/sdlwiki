@@ -61,6 +61,12 @@ These are the supported properties:
   enable_anisotropy of [SDL_GPUSamplerCreateInfo](SDL_GPUSamplerCreateInfo)
   must be set to false. Disabling optional features allows the application
   to run on some older Android devices. Defaults to true.
+- [`SDL_PROP_GPU_DEVICE_CREATE_FEATURE_VERTEX_STAGE_STORAGE_WRITE_BOOLEAN`](SDL_PROP_GPU_DEVICE_CREATE_FEATURE_VERTEX_STAGE_STORAGE_WRITE_BOOLEAN):
+  Enable Vulkan device feature vertexPipelineStoresAndAtomics. If disabled,
+  read-write vertex storage bindings and textures must not be used in
+  [SDL_BeginGPURenderPass2](SDL_BeginGPURenderPass2). Disabling optional
+  features allows the application to run on some older Android devices.
+  Defaults to true.
 
 These are the current shader format properties:
 

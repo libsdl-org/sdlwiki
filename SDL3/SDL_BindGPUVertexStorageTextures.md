@@ -1,6 +1,6 @@
 # SDL_BindGPUVertexStorageTextures
 
-Binds storage textures for use on the vertex shader.
+Binds readonly storage textures for use on the vertex shader.
 
 ## Header File
 

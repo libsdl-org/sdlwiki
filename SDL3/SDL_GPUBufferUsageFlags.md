@@ -17,6 +17,8 @@ typedef Uint32 SDL_GPUBufferUsageFlags;
 #define SDL_GPU_BUFFERUSAGE_GRAPHICS_STORAGE_READ                   (1u << 3) /**< Buffer supports storage reads in graphics stages. */
 #define SDL_GPU_BUFFERUSAGE_COMPUTE_STORAGE_READ                    (1u << 4) /**< Buffer supports storage reads in the compute stage. */
 #define SDL_GPU_BUFFERUSAGE_COMPUTE_STORAGE_WRITE                   (1u << 5) /**< Buffer supports storage writes in the compute stage. */
+#define SDL_GPU_BUFFERUSAGE_GRAPHICS_STORAGE_WRITE                  (1u << 6) /**< Buffer supports storage writes in graphics stages. */
+#define SDL_GPU_BUFFERUSAGE_QUERY                                   (1u << 7) /**< Buffer supports queries. */
 ```
 
 ## Remarks
