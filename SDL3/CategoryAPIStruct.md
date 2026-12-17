@@ -67,6 +67,7 @@ easier to look at the Structs section [in a specific category](APIByCategory) in
 - [SDL_GPUStencilOpState](SDL_GPUStencilOpState)
 - [SDL_GPUStorageBufferReadWriteBinding](SDL_GPUStorageBufferReadWriteBinding)
 - [SDL_GPUStorageTextureReadWriteBinding](SDL_GPUStorageTextureReadWriteBinding)
+- [SDL_GPUTextureCopyInfo](SDL_GPUTextureCopyInfo)
 - [SDL_GPUTextureCreateInfo](SDL_GPUTextureCreateInfo)
 - [SDL_GPUTextureLocation](SDL_GPUTextureLocation)
 - [SDL_GPUTextureRegion](SDL_GPUTextureRegion)

@@ -115,6 +115,8 @@ to look at the Functions section [in a specific category](APIByCategory) instead
 - [SDL_ConvertSurfaceAndColorspace](SDL_ConvertSurfaceAndColorspace)
 - [SDL_CopyFile](SDL_CopyFile)
 - [SDL_CopyGPUBufferToBuffer](SDL_CopyGPUBufferToBuffer)
+- [SDL_CopyGPUBufferToTexture](SDL_CopyGPUBufferToTexture)
+- [SDL_CopyGPUTextureToBuffer](SDL_CopyGPUTextureToBuffer)
 - [SDL_CopyGPUTextureToTexture](SDL_CopyGPUTextureToTexture)
 - [SDL_CopyProperties](SDL_CopyProperties)
 - [SDL_copysign](SDL_copysign)
