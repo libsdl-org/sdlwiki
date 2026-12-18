@@ -6,6 +6,7 @@
 - [INTRO-mingw](INTRO-mingw)
 - [INTRO-visualstudio](INTRO-visualstudio)
 - [INTRO-xcode](INTRO-xcode)
+- [README-GPU-3.6](README-GPU-3.6)
 - [README-android](README-android)
 - [README-bsd](README-bsd)
 - [README-cmake](README-cmake)

@@ -82,6 +82,8 @@ These are the current shader format properties:
   The app is able to provide MSL shaders if applicable.
 - [`SDL_PROP_GPU_DEVICE_CREATE_SHADERS_METALLIB_BOOLEAN`](SDL_PROP_GPU_DEVICE_CREATE_SHADERS_METALLIB_BOOLEAN):
   The app is able to provide Metal shader libraries if applicable.
+- [`SDL_PROP_GPU_DEVICE_CREATE_SHADERS_WGSL_BOOLEAN`](SDL_PROP_GPU_DEVICE_CREATE_SHADERS_WGSL_BOOLEAN):
+  The app is able to provide WGSL shaders if applicable.
 
 With the D3D12 backend:
 
@@ -126,15 +128,16 @@ With the Vulkan backend:
   Vulkan-specific options such as increasing the API version and opting
   into extensions aside from the minimal set SDL requires.
 
-With the Metal backend: -
-[`SDL_PROP_GPU_DEVICE_CREATE_METAL_ALLOW_MACFAMILY1_BOOLEAN`](SDL_PROP_GPU_DEVICE_CREATE_METAL_ALLOW_MACFAMILY1_BOOLEAN):
-By default, macOS support requires what Apple calls "MTLGPUFamilyMac2"
-hardware or newer. However, an application can set this property to true to
-enable support for "MTLGPUFamilyMac1" hardware, if (and only if) the
-application does not write to sRGB textures. (For history's sake:
-MacFamily1 also does not support indirect command buffers, MSAA depth
-resolve, and stencil resolve/feedback, but these are not exposed features
-in [SDL_GPU](SDL_GPU).)
+With the Metal backend:
+
+- [`SDL_PROP_GPU_DEVICE_CREATE_METAL_ALLOW_MACFAMILY1_BOOLEAN`](SDL_PROP_GPU_DEVICE_CREATE_METAL_ALLOW_MACFAMILY1_BOOLEAN):
+  By default, macOS support requires what Apple calls "MTLGPUFamilyMac2"
+  hardware or newer. However, an application can set this property to true
+  to enable support for "MTLGPUFamilyMac1" hardware, if (and only if) the
+  application does not write to sRGB textures. (For history's sake:
+  MacFamily1 also does not support indirect command buffers, MSAA depth
+  resolve, and stencil resolve/feedback, but these are not exposed features
+  in [SDL_GPU](SDL_GPU).)
 
 ## Version
 
