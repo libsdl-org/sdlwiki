@@ -30,7 +30,7 @@ This function is available since SDL 3.2.0.
 
 ## See Also
 
-- [SDL_IsPhone](SDL_IsPhone)
+- [SDL_GetDeviceFormFactor](SDL_GetDeviceFormFactor)
 
 ----
 [CategoryAPI](CategoryAPI), [CategoryAPIFunction](CategoryAPIFunction), [CategorySystem](CategorySystem)

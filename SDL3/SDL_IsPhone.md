@@ -30,7 +30,7 @@ This function is available since SDL 3.6.0.
 
 ## See Also
 
-- [SDL_IsTablet](SDL_IsTablet)
+- [SDL_GetDeviceFormFactor](SDL_GetDeviceFormFactor)
 
 ----
 [CategoryAPI](CategoryAPI), [CategoryAPIFunction](CategoryAPIFunction), [CategorySystem](CategorySystem)
