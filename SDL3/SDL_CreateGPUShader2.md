@@ -234,6 +234,9 @@ power of two, but can be any size. Consult the
 [WebGPU spec](https://www.w3.org/TR/WGSL/#alignment-and-size)
 for more.
 
+Also note that WebGPU does not support atomic functions in the vertex
+stage.
+
 **Example**
 
 If a vertex shader binds 2 samplers, 2 readonly storage textures, 2
