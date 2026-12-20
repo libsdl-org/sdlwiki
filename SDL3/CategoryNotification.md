@@ -34,3 +34,8 @@ which simply takes a header (required), message (optional), image
 - [SDL_ShowNotification](SDL_ShowNotification)
 - [SDL_ShowNotificationWithProperties](SDL_ShowNotificationWithProperties)
 <!-- END CATEGORY LIST -->
+
+
+----
+[CategoryAPICategory](CategoryAPICategory)
+
