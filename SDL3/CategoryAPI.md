@@ -51,6 +51,7 @@ probably want to look at the [API by category](APIByCategory) instead.
 - [CategoryMisc](CategoryMisc)
 - [CategoryMouse](CategoryMouse)
 - [CategoryMutex](CategoryMutex)
+- [CategoryNotification](CategoryNotification)
 - [CategoryPen](CategoryPen)
 - [CategoryPixels](CategoryPixels)
 - [CategoryPlatform](CategoryPlatform)

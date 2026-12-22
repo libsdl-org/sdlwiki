@@ -43,6 +43,7 @@ A more human-friendly version is over in [APIByCategory](APIByCategory), if you 
 - [CategoryMisc](CategoryMisc)
 - [CategoryMouse](CategoryMouse)
 - [CategoryMutex](CategoryMutex)
+- [CategoryNotification](CategoryNotification)
 - [CategoryPen](CategoryPen)
 - [CategoryPixels](CategoryPixels)
 - [CategoryPlatform](CategoryPlatform)
