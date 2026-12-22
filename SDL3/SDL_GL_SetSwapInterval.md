@@ -25,6 +25,10 @@ bool SDL_GL_SetSwapInterval(int interval);
 
 ## Remarks
 
+The swap interval only affects buffer swaps, so it has no effect on
+single-buffered contexts ([SDL_GL_DOUBLEBUFFER](SDL_GL_DOUBLEBUFFER) set to
+0).
+
 Some systems allow specifying -1 for the interval, to enable adaptive
 vsync. Adaptive vsync works the same as vsync, but if you've already missed
 the vertical retrace for a given frame, it swaps buffers immediately, which
