@@ -222,8 +222,9 @@ typedef enum SDL_EventType
 
     /* Notification events */
     SDL_EVENT_NOTIFICATION_ACTION_INVOKED = 0x1500, /**< A user response to a system notification was received. (since SDL 3.6.0) */
+    SDL_EVENT_NOTIFICATION_DISMISSED = 0x1501,      /**< A system notification was dismissed. (since SDL 3.6.0) */
     SDL_EVENT_NOTIFICATION_FIRST = SDL_EVENT_NOTIFICATION_ACTION_INVOKED,
-    SDL_EVENT_NOTIFICATION_LAST = SDL_EVENT_NOTIFICATION_ACTION_INVOKED,
+    SDL_EVENT_NOTIFICATION_LAST = SDL_EVENT_NOTIFICATION_DISMISSED,
 
     /* Render events */
     SDL_EVENT_RENDER_TARGETS_RESET = 0x2000, /**< The render targets have been reset and their contents need to be updated */

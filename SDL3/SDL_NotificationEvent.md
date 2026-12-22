@@ -11,7 +11,7 @@ Defined in [<SDL3/SDL_events.h>](https://github.com/libsdl-org/SDL/blob/main/inc
 ```c
 typedef struct SDL_NotificationEvent
 {
-    SDL_EventType type; /**< SDL_EVENT_NOTIFICATION_ACTION_INVOKED */
+    SDL_EventType type; /**< SDL_EVENT_NOTIFICATION_ACTION_INVOKED, SDL_EVENT_NOTIFICATION_DISMISSED */
     Uint32 reserved;
     Uint64 timestamp;         /**< In nanoseconds, populated using SDL_GetTicksNS() */
     SDL_NotificationID which; /**< The ID of the notification that generated this event. */
@@ -25,6 +25,12 @@ An `action_id` value of 'default' for an
 [SDL_EVENT_NOTIFICATION_ACTION_INVOKED](SDL_EVENT_NOTIFICATION_ACTION_INVOKED)
 event indicates that the notification was interacted with without selecting
 a specific action (e.g. the body of the notification was clicked on).
+
+An [SDL_EVENT_NOTIFICATION_DISMISSED](SDL_EVENT_NOTIFICATION_DISMISSED)
+event occurs when the user explicitly dismisses a notification, or a
+transient notification expires. It does not occur if a notification is
+ignored and moved to the system notification center. Platforms are not
+guaranteed to emit this event in all cases.
 
 ## Version
 
