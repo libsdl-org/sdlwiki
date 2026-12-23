@@ -234,8 +234,12 @@ power of two, but can be any size. Consult the
 [WebGPU spec](https://www.w3.org/TR/WGSL/#alignment-and-size)
 for more.
 
-Also note that WebGPU does not support atomic functions in the vertex
-stage.
+Also note that WebGPU does not support vertex-stage writes. This is a
+limitation of WebGPU.
+
+Also also note that R/W storage textures can't have any other usages than
+`SDL_GPU_TEXTUREUSAGE_GRAPHICS_STORAGE_***`. This is a limitation of
+WebGPU.
 
 **Example**
 

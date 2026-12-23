@@ -31,6 +31,9 @@ All operations related to copying to or from buffers or textures take place
 inside a copy pass. You must not begin another copy pass, or a render pass
 or compute pass before ending the copy pass.
 
+Note that the WebGPU backend does not support timestamps for copy passes.
+This is a limitation of WebGPU.
+
 ## Version
 
 This function is available since SDL 3.6.0.

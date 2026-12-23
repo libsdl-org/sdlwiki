@@ -57,6 +57,10 @@ fine.
 Note that atomic writes to textures in fragment shaders are not supported
 on Apple devices. Use these at your own risk.
 
+Also note that the WebGPU backend does not support vertex writes. This is a
+limitation of WebGPU. If you plan on using the WebGPU backend, keep this in
+mind!
+
 ## Version
 
 This function is available since SDL 3.6.0.
