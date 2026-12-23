@@ -1,6 +1,6 @@
 # SDL_HINT_ORIENTATIONS
 
-A variable controlling which orientations are allowed on iOS/Android.
+A variable controlling which orientations are allowed on mobile platforms.
 
 ## Header File
 
@@ -25,10 +25,15 @@ This variable is a space delimited list of the following values:
 - "PortraitUpsideDown"
 
 If this hint isn't set, Android uses the orientation from the activity's
-android:screenOrientation in the manifest, if any, and iOS uses the
-orientations from the application's Info.plist.
+android:screenOrientation in the manifest, if any. Otherwise a resizable
+window allows all orientations, and a window that isn't resizable is
+landscape if it is wider than it is tall, and portrait otherwise.
 
-This hint should be set before SDL is initialized.
+On iOS the orientations are limited to those in the application's
+Info.plist, and "PortraitUpsideDown" is never allowed on iPhone.
+
+This hint can be set anytime, and affects existing windows. This hint
+should only be set on the main thread.
 
 ## Version
 
