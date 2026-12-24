@@ -42,6 +42,11 @@ mode, you may suppress this behavior with
 If the caller enables a grab while another window is currently grabbed, the
 other window loses its grab in favor of the caller's window.
 
+On Windows, when raw keyboard input is enabled with
+[`SDL_HINT_WINDOWS_RAW_KEYBOARD`](SDL_HINT_WINDOWS_RAW_KEYBOARD), keyboard
+grab blocks the Windows key and other hotkeys using RIDEV_NOHOTKEYS, but
+Alt+Tab and Alt+Esc are still handled by the system.
+
 ## Thread Safety
 
 This function should only be called on the main thread.
