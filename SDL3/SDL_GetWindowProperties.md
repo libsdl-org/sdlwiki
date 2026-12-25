@@ -95,6 +95,9 @@ On macOS:
 
 - [`SDL_PROP_WINDOW_COCOA_WINDOW_POINTER`](SDL_PROP_WINDOW_COCOA_WINDOW_POINTER):
   the `(__unsafe_unretained)` NSWindow associated with the window
+- [`SDL_PROP_WINDOW_COCOA_VIEW_POINTER`](SDL_PROP_WINDOW_COCOA_VIEW_POINTER):
+  the `(__unsafe_unretained)` NSView that SDL uses for the window's
+  content, valid for the lifetime of the window. (since SDL 3.6.0)
 - [`SDL_PROP_WINDOW_COCOA_METAL_VIEW_TAG_NUMBER`](SDL_PROP_WINDOW_COCOA_METAL_VIEW_TAG_NUMBER):
   the NSInteger tag associated with metal views on the window
 
