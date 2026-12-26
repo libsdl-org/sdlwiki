@@ -36,6 +36,9 @@ you must free the surface before you free the pixel data.
 Pitch is the offset in bytes from one row of pixels to the next, e.g.
 `(width * 4)` for [`SDL_PIXELFORMAT_RGBA8888`](SDL_PIXELFORMAT_RGBA8888).
 
+The pixels pointer and pitch must be aligned for the pixel format, see
+[SDL_Surface](SDL_Surface) for details.
+
 You may pass NULL for pixels and 0 for pitch to create a surface that you
 will fill in with valid values later.
 

@@ -34,6 +34,11 @@ bool SDL_ConvertPixelsAndColorspace(int width, int height, SDL_PixelFormat src_f
 (bool) Returns true on success or false on failure; call
 [SDL_GetError](SDL_GetError)() for more information.
 
+## Remarks
+
+The source and destination pixels and pitches must be aligned for their
+pixel formats, see [SDL_Surface](SDL_Surface) for details.
+
 ## Thread Safety
 
 The same destination pixels should not be used from two threads at once. It

@@ -35,6 +35,9 @@ bool SDL_PremultiplyAlpha(int width, int height, SDL_PixelFormat src_format, con
 
 This is safe to use with src == dst, but not for other overlapping areas.
 
+The source and destination pixels and pitches must be aligned for their
+pixel formats, see [SDL_Surface](SDL_Surface) for details.
+
 ## Thread Safety
 
 The same destination pixels should not be used from two threads at once. It

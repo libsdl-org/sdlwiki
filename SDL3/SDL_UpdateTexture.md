@@ -31,6 +31,8 @@ bool SDL_UpdateTexture(SDL_Texture *texture, const SDL_Rect *rect, const void *p
 The pixel data must be in the pixel format of the texture, which can be
 queried using the
 [SDL_PROP_TEXTURE_FORMAT_NUMBER](SDL_PROP_TEXTURE_FORMAT_NUMBER) property.
+The pixels pointer and pitch must be aligned for the pixel format, see
+[SDL_Surface](SDL_Surface) for details.
 
 This is a fairly slow function, intended for use with static textures that
 do not change often.
