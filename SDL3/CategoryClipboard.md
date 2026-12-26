@@ -13,6 +13,9 @@ calling [SDL_GetClipboardText](SDL_GetClipboardText)() and
 with C strings in UTF-8 encoding. Data transmission and encoding conversion
 is completely managed by SDL.
 
+You should initialize the video subsystem and run the SDL event loop when
+using the clipboard APIs.
+
 ## Clipboard callbacks (data other than text)
 
 Things get more complicated when the clipboard contains something other
