@@ -27,7 +27,7 @@ bool SDL_SetWindowMouseRect(SDL_Window *window, const SDL_Rect *rect);
 ## Remarks
 
 Note that this does NOT grab the cursor, it only defines the area a cursor
-is restricted to when the window has mouse focus.
+is restricted to when the window has input focus.
 
 ## Thread Safety
 
