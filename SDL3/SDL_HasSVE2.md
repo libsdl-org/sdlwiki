@@ -18,8 +18,11 @@ bool SDL_HasSVE2(void);
 
 ## Remarks
 
-This is only relevant on ARM64 Linux. On other platforms it always returns
-false.
+This always returns false on CPUs that aren't using ARM instruction sets.
+
+## Thread Safety
+
+It is safe to call this function from any thread.
 
 ## Version
 
