@@ -16,6 +16,11 @@ is completely managed by SDL.
 You should initialize the video subsystem and run the SDL event loop when
 using the clipboard APIs.
 
+Changes made to the clipboard are detected when events are processed. On
+most platforms this works without creating a window, but on Wayland the
+application only receives clipboard changes when a window has keyboard
+focus.
+
 ## Clipboard callbacks (data other than text)
 
 Things get more complicated when the clipboard contains something other

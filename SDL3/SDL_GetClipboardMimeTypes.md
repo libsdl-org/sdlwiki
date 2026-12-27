@@ -25,6 +25,12 @@ NULL on failure; call [SDL_GetError](SDL_GetError)() for more information.
 This should be freed with [SDL_free](SDL_free)() when it is no longer
 needed.
 
+## Remarks
+
+The list of mime types is updated as events are processed, so you should
+call [SDL_PumpEvents](SDL_PumpEvents)() or otherwise run the event loop
+before calling this function.
+
 ## Thread Safety
 
 This function should only be called on the main thread.
