@@ -146,6 +146,8 @@ This list matches the latest in SDL3's revision control.
 - [SDL_JOYSTICK_LINUX_DIGITAL_HATS](SDL_HINT_JOYSTICK_LINUX_DIGITAL_HATS): A variable controlling whether joysticks on Linux will always treat 'hat' axis inputs (ABS_HAT0X - ABS_HAT3Y) as 8-way digital hats without checking whether they may be analog.
 - [SDL_JOYSTICK_LINUX_HAT_DEADZONES](SDL_HINT_JOYSTICK_LINUX_HAT_DEADZONES): A variable controlling whether digital hats on Linux will apply deadzones to their underlying input axes or use unfiltered values.
 - [SDL_JOYSTICK_MFI](SDL_HINT_JOYSTICK_MFI): A variable controlling whether GCController should be used for controller handling.
+- [SDL_JOYSTICK_ONLY_DEVICES](SDL_HINT_JOYSTICK_ONLY_DEVICES): A variable containing a list of devices that should be listed as joysticks but not gamepads.
+- [SDL_JOYSTICK_ONLY_DEVICES_EXCLUDED](SDL_HINT_JOYSTICK_ONLY_DEVICES_EXCLUDED): A variable overriding SDL_HINT_JOYSTICK_ONLY_DEVICES and the built in device list, allowing them to get gamepad mappings.
 - [SDL_JOYSTICK_ROG_CHAKRAM](SDL_HINT_JOYSTICK_ROG_CHAKRAM): A variable controlling whether the ROG Chakram mice should show up as joysticks.
 - [SDL_JOYSTICK_THROTTLE_DEVICES](SDL_HINT_JOYSTICK_THROTTLE_DEVICES): A variable containing a list of throttle style controllers.
 - [SDL_JOYSTICK_THROTTLE_DEVICES_EXCLUDED](SDL_HINT_JOYSTICK_THROTTLE_DEVICES_EXCLUDED): A variable containing a list of devices that are not throttle style controllers.

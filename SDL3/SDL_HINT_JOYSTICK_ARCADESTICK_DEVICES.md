@@ -28,6 +28,10 @@ This hint can be set anytime.
 
 This hint is available since SDL 3.2.0.
 
+## See Also
+
+- [SDL_HINT_JOYSTICK_ARCADESTICK_DEVICES_EXCLUDED](SDL_HINT_JOYSTICK_ARCADESTICK_DEVICES_EXCLUDED)
+
 ----
 [CategoryAPI](CategoryAPI), [CategoryAPIMacro](CategoryAPIMacro), [CategoryHints](CategoryHints)
 

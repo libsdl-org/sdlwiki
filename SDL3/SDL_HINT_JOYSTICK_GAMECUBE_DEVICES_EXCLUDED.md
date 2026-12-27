@@ -32,6 +32,10 @@ This hint can be set anytime.
 
 This hint is available since SDL 3.2.0.
 
+## See Also
+
+- [SDL_HINT_JOYSTICK_GAMECUBE_DEVICES](SDL_HINT_JOYSTICK_GAMECUBE_DEVICES)
+
 ----
 [CategoryAPI](CategoryAPI), [CategoryAPIMacro](CategoryAPIMacro), [CategoryHints](CategoryHints)
 
