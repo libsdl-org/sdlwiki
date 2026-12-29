@@ -15,13 +15,14 @@ char * SDL_GetPrimarySelectionText(void);
 ## Return Value
 
 (char *) Returns the primary selection text on success or an empty string
-on failure; call [SDL_GetError](SDL_GetError)() for more information. This
-should be freed with [SDL_free](SDL_free)() when it is no longer needed.
+or NULL on failure; call [SDL_GetError](SDL_GetError)() for more
+information. This should be freed with [SDL_free](SDL_free)() when it is no
+longer needed.
 
 ## Remarks
 
-This function returns an empty string if there is not enough memory left
-for a copy of the primary selection's content.
+This function returns an empty string or NULL if there is not enough memory
+left for a copy of the primary selection's content.
 
 ## Thread Safety
 
