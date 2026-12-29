@@ -9,7 +9,7 @@ Defined in [<SDL3/SDL_begin_code.h>](https://github.com/libsdl-org/SDL/blob/main
 ## Syntax
 
 ```c
-#define SDL_DEPRECATED __attribute__((deprecated))
+#define SDL_DEPRECATED [[deprecated]]
 ```
 
 ## Remarks
