@@ -1,6 +1,6 @@
 # SDL_HINT_NO_SIGNAL_HANDLERS
 
-Tell SDL not to catch the SIGINT or SIGTERM signals on POSIX platforms.
+Tell SDL not to catch the SIGINT or SIGTERM signals.
 
 ## Header File
 

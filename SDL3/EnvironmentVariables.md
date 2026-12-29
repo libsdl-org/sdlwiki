@@ -182,7 +182,7 @@ This list matches the latest in SDL3's revision control.
 - [SDL_MOUSE_RELATIVE_WARP_MOTION](SDL_HINT_MOUSE_RELATIVE_WARP_MOTION): A variable controlling whether a motion event should be generated for mouse warping in relative mode.
 - [SDL_MOUSE_TOUCH_EVENTS](SDL_HINT_MOUSE_TOUCH_EVENTS): A variable controlling whether mouse events should generate synthetic touch events.
 - [SDL_MUTE_CONSOLE_KEYBOARD](SDL_HINT_MUTE_CONSOLE_KEYBOARD): A variable controlling whether the keyboard should be muted on the console.
-- [SDL_NO_SIGNAL_HANDLERS](SDL_HINT_NO_SIGNAL_HANDLERS): Tell SDL not to catch the SIGINT or SIGTERM signals on POSIX platforms.
+- [SDL_NO_SIGNAL_HANDLERS](SDL_HINT_NO_SIGNAL_HANDLERS): Tell SDL not to catch the SIGINT or SIGTERM signals.
 - [SDL_OPENGL_ES_DRIVER](SDL_HINT_OPENGL_ES_DRIVER): A variable controlling what driver to use for OpenGL ES contexts.
 - [SDL_OPENGL_FORCE_SRGB_FRAMEBUFFER](SDL_HINT_OPENGL_FORCE_SRGB_FRAMEBUFFER): A variable controlling whether to force an sRGB-capable OpenGL context.
 - [SDL_OPENGL_LIBRARY](SDL_HINT_OPENGL_LIBRARY): Specify the OpenGL library to load.
