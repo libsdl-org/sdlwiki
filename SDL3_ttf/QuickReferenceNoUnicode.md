@@ -61,6 +61,7 @@ TTF_HorizontalAlignment TTF_GetFontWrapAlignment(const TTF_Font *font);         
 int TTF_GetFontHeight(const TTF_Font *font);                                                                                               // Query the total height of a font.
 int TTF_GetFontAscent(const TTF_Font *font);                                                                                               // Query the offset from the baseline to the top of a font.
 int TTF_GetFontDescent(const TTF_Font *font);                                                                                              // Query the offset from the baseline to the bottom of a font.
+bool TTF_GetFontBounds(const TTF_Font *font, int *minx, int *maxx, int *miny, int *maxy);                                                  // Query the bounds that contain any glyph in a font.
 void TTF_SetFontLineSkip(TTF_Font *font, int lineskip);                                                                                    // Set the spacing between lines of text for a font.
 int TTF_GetFontLineSkip(const TTF_Font *font);                                                                                             // Query the spacing between lines of text for a font.
 void TTF_SetFontKerning(TTF_Font *font, bool enabled);                                                                                     // Set if kerning is enabled for a font.
