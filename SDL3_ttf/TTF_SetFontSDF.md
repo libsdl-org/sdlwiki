@@ -30,8 +30,10 @@ more information.
 SDF is a technique that helps fonts look sharp even when scaling and
 rotating, and requires special shader support for display.
 
-This works with Blended APIs, and generates the raw signed distance values
-in the alpha channel of the resulting texture.
+This works with blended rendering APIs and text engines, and generates the
+raw signed distance values in the alpha channel of the resulting texture.
+Rendering an SDF font with non-blended APIs will fail, but this can be
+toggled at runtime.
 
 SDF glyph images extend 8 pixels past the glyph bounds on each side, to
 hold the distance values outside the glyph. Text sizes don't include this
