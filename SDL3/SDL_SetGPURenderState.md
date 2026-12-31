@@ -37,6 +37,10 @@ This function should be called on the thread that created the renderer.
 
 This function is available since SDL 3.4.0.
 
+## See Also
+
+- [SDL_GetGPURenderState](SDL_GetGPURenderState)
+
 ----
 [CategoryAPI](CategoryAPI), [CategoryAPIFunction](CategoryAPIFunction), [CategoryRender](CategoryRender)
 

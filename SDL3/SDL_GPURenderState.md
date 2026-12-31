@@ -21,6 +21,7 @@ This struct is available since SDL 3.4.0.
 - [SDL_CreateGPURenderState](SDL_CreateGPURenderState)
 - [SDL_SetGPURenderStateFragmentUniforms](SDL_SetGPURenderStateFragmentUniforms)
 - [SDL_SetGPURenderState](SDL_SetGPURenderState)
+- [SDL_GetGPURenderState](SDL_GetGPURenderState)
 - [SDL_DestroyGPURenderState](SDL_DestroyGPURenderState)
 
 ----
