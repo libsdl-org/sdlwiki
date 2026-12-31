@@ -50,6 +50,7 @@ details: https://github.com/libsdl-org/SDL/issues/986
 - [SDL_GetCurrentRenderOutputSize](SDL_GetCurrentRenderOutputSize)
 - [SDL_GetDefaultTextureScaleMode](SDL_GetDefaultTextureScaleMode)
 - [SDL_GetGPURendererDevice](SDL_GetGPURendererDevice)
+- [SDL_GetGPURenderState](SDL_GetGPURenderState)
 - [SDL_GetNumRenderDrivers](SDL_GetNumRenderDrivers)
 - [SDL_GetRenderClipRect](SDL_GetRenderClipRect)
 - [SDL_GetRenderClipRectFloat](SDL_GetRenderClipRectFloat)

@@ -412,6 +412,7 @@ to look at the Functions section [in a specific category](APIByCategory) instead
 - [SDL_GetGPUDeviceProperties](SDL_GetGPUDeviceProperties)
 - [SDL_GetGPUDriver](SDL_GetGPUDriver)
 - [SDL_GetGPURendererDevice](SDL_GetGPURendererDevice)
+- [SDL_GetGPURenderState](SDL_GetGPURenderState)
 - [SDL_GetGPUShaderFormats](SDL_GetGPUShaderFormats)
 - [SDL_GetGPUSwapchainTextureFormat](SDL_GetGPUSwapchainTextureFormat)
 - [SDL_GetGPUTextureFormatFromPixelFormat](SDL_GetGPUTextureFormatFromPixelFormat)
