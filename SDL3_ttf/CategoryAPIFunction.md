@@ -29,6 +29,7 @@
 - [TTF_FontIsFixedWidth](TTF_FontIsFixedWidth)
 - [TTF_FontIsScalable](TTF_FontIsScalable)
 - [TTF_GetFontAscent](TTF_GetFontAscent)
+- [TTF_GetFontBounds](TTF_GetFontBounds)
 - [TTF_GetFontCharSpacing](TTF_GetFontCharSpacing)
 - [TTF_GetFontDescent](TTF_GetFontDescent)
 - [TTF_GetFontDirection](TTF_GetFontDirection)
