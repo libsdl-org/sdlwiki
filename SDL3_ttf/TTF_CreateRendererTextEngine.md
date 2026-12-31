@@ -25,6 +25,12 @@ TTF_TextEngine * TTF_CreateRendererTextEngine(SDL_Renderer *renderer);
 [TTF_TextEngine](TTF_TextEngine) object or NULL on failure; call
 SDL_GetError() for more information.
 
+## Remarks
+
+The glyph textures use the renderer's default texture scale mode, which is
+linear filtering unless it has been changed with
+SDL_SetDefaultTextureScaleMode() before creating the text engine.
+
 ## Thread Safety
 
 This function should be called on the thread that created the renderer.

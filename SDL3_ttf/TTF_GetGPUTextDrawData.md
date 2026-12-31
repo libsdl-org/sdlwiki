@@ -38,7 +38,8 @@ follows the same convention used by the SDL_GPU API. If you want to use a
 different coordinate system you will need to transform the vertices
 yourself.
 
-If the text looks blocky use linear filtering.
+If the text looks blocky use linear filtering. For sharp text, position the
+glyphs on whole pixels in your output.
 
 ## Thread Safety
 

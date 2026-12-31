@@ -32,6 +32,10 @@ more information.
 [TTF_CreateRendererTextEngine](TTF_CreateRendererTextEngine)(), and will
 draw using the renderer passed to that function.
 
+Each glyph is positioned on an output pixel boundary, taking into account
+the render scale, viewport, and logical presentation, so text stays sharp
+at any position.
+
 ## Thread Safety
 
 This function should be called on the thread that created the text.
