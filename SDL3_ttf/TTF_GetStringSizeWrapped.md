@@ -34,6 +34,9 @@ more information.
 This will report the width and height, in pixels, of the space that the
 specified string will take to fully render.
 
+If SDF rendering is enabled, the size doesn't include the SDF padding; see
+[TTF_SetFontSDF](TTF_SetFontSDF)() for details.
+
 Text is wrapped to multiple lines on line endings and on word boundaries if
 it extends beyond `wrap_width` in pixels.
 

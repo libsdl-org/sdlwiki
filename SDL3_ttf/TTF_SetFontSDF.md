@@ -33,6 +33,14 @@ rotating, and requires special shader support for display.
 This works with Blended APIs, and generates the raw signed distance values
 in the alpha channel of the resulting texture.
 
+SDF glyph images extend 8 pixels past the glyph bounds on each side, to
+hold the distance values outside the glyph. Text sizes don't include this
+padding but text surfaces do, so a surface rendered with SDF is 16 pixels
+wider and taller than the size reported by
+[TTF_GetStringSize](TTF_GetStringSize)() and you should offset your
+rendering by 8 pixels in both directions. Text engines automatically handle
+this and render SDF text normally.
+
 This updates any [TTF_Text](TTF_Text) objects using this font, and clears
 already-generated glyphs, if any, from the cache.
 
