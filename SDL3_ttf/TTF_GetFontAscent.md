@@ -27,6 +27,8 @@ int TTF_GetFontAscent(const TTF_Font *font);
 
 This is a positive value, relative to the baseline.
 
+This includes adjustment for any font outline.
+
 ## Thread Safety
 
 It is safe to call this function from any thread.
