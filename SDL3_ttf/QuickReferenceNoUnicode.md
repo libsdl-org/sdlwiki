@@ -128,6 +128,7 @@ void TTF_DestroyGLTextEngine(TTF_TextEngine *engine);                           
 void TTF_SetGLTextEngineWinding(TTF_TextEngine *engine, TTF_GLTextEngineWinding winding);                                                  // Sets the winding order of the vertices returned by TTF_GetGLTextDrawData for a particular GL text engine.
 TTF_GLTextEngineWinding TTF_GetGLTextEngineWinding(const TTF_TextEngine *engine);                                                          // Get the winding order of the vertices returned by TTF_GetGLTextDrawData for a particular GL text engine.
 TTF_Text * TTF_CreateText(TTF_TextEngine *engine, TTF_Font *font, const char *text, size_t length);                                        // Create a text object from UTF-8 text and a text engine.
+TTF_Text * TTF_CopyText(TTF_Text *text);                                                                                                   // Create a copy of an existing text object.
 SDL_PropertiesID TTF_GetTextProperties(TTF_Text *text);                                                                                    // Get the properties associated with a text object.
 bool TTF_SetTextEngine(TTF_Text *text, TTF_TextEngine *engine);                                                                            // Set the text engine used by a text object.
 TTF_TextEngine * TTF_GetTextEngine(TTF_Text *text);                                                                                        // Get the text engine used by a text object.
