@@ -41,6 +41,7 @@ available at: https://www.freetype.org/
 - [TTF_GetFontBounds](TTF_GetFontBounds)
 - [TTF_GetFontCapHeight](TTF_GetFontCapHeight)
 - [TTF_GetFontCharSpacing](TTF_GetFontCharSpacing)
+- [TTF_GetFontCodepoints](TTF_GetFontCodepoints)
 - [TTF_GetFontDescent](TTF_GetFontDescent)
 - [TTF_GetFontDirection](TTF_GetFontDirection)
 - [TTF_GetFontDPI](TTF_GetFontDPI)
