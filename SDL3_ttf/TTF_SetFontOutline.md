@@ -34,6 +34,12 @@ and
 [`TTF_PROP_FONT_OUTLINE_MITER_LIMIT_NUMBER`](TTF_PROP_FONT_OUTLINE_MITER_LIMIT_NUMBER)
 when setting the font outline.
 
+The outline adds `outline` pixels around each glyph without changing the
+glyph advances, so each line of text is 2 * `outline` pixels wider. To draw
+the same text without an outline on top of outlined text, wrap it at the
+outlined wrap width minus 2 * `outline`, so the lines break in the same
+places, and offset it by `outline` pixels in each direction.
+
 This updates any [TTF_Text](TTF_Text) objects using this font, and clears
 already-generated glyphs, if any, from the cache.
 
@@ -47,6 +53,7 @@ This function is available since SDL_ttf 3.0.0.
 
 ## See Also
 
+- [TTF_CopyFont](TTF_CopyFont)
 - [TTF_GetFontOutline](TTF_GetFontOutline)
 
 ----
