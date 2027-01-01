@@ -27,7 +27,8 @@ SDL_GetError() for more information.
 
 ## Thread Safety
 
-This function should be called on the thread that created the device.
+This function may be called on any thread, but the engine and the fonts and
+text used with it should only be used on that thread.
 
 ## Version
 
