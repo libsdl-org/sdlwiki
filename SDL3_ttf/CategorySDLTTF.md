@@ -16,6 +16,7 @@ available at: https://www.freetype.org/
 - [TTF_ClearFallbackFonts](TTF_ClearFallbackFonts)
 - [TTF_CloseFont](TTF_CloseFont)
 - [TTF_CopyFont](TTF_CopyFont)
+- [TTF_CopyText](TTF_CopyText)
 - [TTF_CreateGLTextEngine](TTF_CreateGLTextEngine)
 - [TTF_CreateGLTextEngineWithProperties](TTF_CreateGLTextEngineWithProperties)
 - [TTF_CreateGPUTextEngine](TTF_CreateGPUTextEngine)
