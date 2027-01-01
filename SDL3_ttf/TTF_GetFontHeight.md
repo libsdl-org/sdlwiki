@@ -27,6 +27,9 @@ int TTF_GetFontHeight(const TTF_Font *font);
 
 This is usually equal to point size.
 
+This doesn't include the font outline, which adds 2 * outline pixels to the
+text height.
+
 ## Thread Safety
 
 It is safe to call this function from any thread.

@@ -23,6 +23,14 @@ int TTF_GetFontLineSkip(const TTF_Font *font);
 
 (int) Returns the font's recommended spacing.
 
+## Remarks
+
+This is the distance between the baselines of lines of text, and doesn't
+include adjustment for the font outline, so the outlines of adjacent lines
+can touch or overlap. You can use
+[TTF_SetFontLineSkip](TTF_SetFontLineSkip)() to add more space between
+lines.
+
 ## Thread Safety
 
 It is safe to call this function from any thread.
