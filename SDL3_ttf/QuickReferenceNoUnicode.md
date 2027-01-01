@@ -88,6 +88,7 @@ bool TTF_SetFontLanguage(TTF_Font *font, const char *language_bcp47);           
 bool TTF_SetFontFeatures(TTF_Font *font, const TTF_FontFeature *features, int count);                                                      // Set the OpenType features used when shaping text with a font.
 TTF_FontFeature * TTF_GetFontFeatures(const TTF_Font *font, int *count);                                                                   // Get the OpenType features used when shaping text with a font.
 bool TTF_FontHasGlyph(TTF_Font *font, Uint32 ch);                                                                                          // Check whether a glyph is provided by the font for a UNICODE codepoint.
+Uint32 * TTF_GetFontCodepoints(TTF_Font *font, int *count);                                                                                // Get the UNICODE codepoints provided by a font.
 SDL_Surface * TTF_GetGlyphImage(TTF_Font *font, Uint32 ch, TTF_ImageType *image_type);                                                     // Get the pixel image for a UNICODE codepoint.
 SDL_Surface * TTF_GetGlyphImageForIndex(TTF_Font *font, Uint32 glyph_index, TTF_ImageType *image_type);                                    // Get the pixel image for a character index.
 bool TTF_GetGlyphMetrics(TTF_Font *font, Uint32 ch, int *minx, int *maxx, int *miny, int *maxy, int *advance);                             // Query the metrics (dimensions) of a font's glyph for a UNICODE codepoint.

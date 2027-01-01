@@ -33,6 +33,10 @@ This function should be called on the thread that created the font.
 
 This function is available since SDL_ttf 3.0.0.
 
+## See Also
+
+- [TTF_GetFontCodepoints](TTF_GetFontCodepoints)
+
 ----
 [CategoryAPI](CategoryAPI), [CategoryAPIFunction](CategoryAPIFunction), [CategorySDLTTF](CategorySDLTTF)
 
