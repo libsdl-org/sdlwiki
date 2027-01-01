@@ -25,7 +25,8 @@ TTF_GPUAtlasDrawSequence * TTF_GetGPUTextDrawData(TTF_Text *text);
 terminated linked list of
 [TTF_GPUAtlasDrawSequence](TTF_GPUAtlasDrawSequence) objects or NULL if the
 passed text is visibly blank, e.g. "" or " ", or in case of failure; call
-SDL_GetError() for more information.
+SDL_GetError() for more information. This data is automatically cleaned up
+and is valid until the text or its font is modified.
 
 ## Remarks
 
