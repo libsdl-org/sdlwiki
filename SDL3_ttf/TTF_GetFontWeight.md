@@ -35,6 +35,10 @@ int TTF_GetFontWeight(const TTF_Font *font);
 
 (int) Returns the font's current weight.
 
+## Remarks
+
+For variable fonts, this is the current value of the weight ("wght") axis.
+
 ## Thread Safety
 
 This function should be called on the thread that created the font.

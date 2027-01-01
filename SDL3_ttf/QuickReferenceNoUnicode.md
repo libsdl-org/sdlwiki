@@ -46,6 +46,9 @@ bool TTF_SetFontSize(TTF_Font *font, float ptsize);                             
 bool TTF_SetFontSizeDPI(TTF_Font *font, float ptsize, int hdpi, int vdpi);                                                                 // Set font size dynamically with target resolutions, in dots per inch.
 float TTF_GetFontSize(TTF_Font *font);                                                                                                     // Get the size of a font.
 bool TTF_GetFontDPI(TTF_Font *font, int *hdpi, int *vdpi);                                                                                 // Get font target resolutions, in dots per inch.
+TTF_FontAxis * TTF_GetFontAxes(const TTF_Font *font, int *count);                                                                          // Get the variation axes of a variable font.
+bool TTF_SetFontAxisValue(TTF_Font *font, Uint32 tag, float value);                                                                        // Set the value of a variation axis in a variable font.
+bool TTF_GetFontAxisValue(const TTF_Font *font, Uint32 tag, float *value);                                                                 // Get the value of a variation axis in a variable font.
 void TTF_SetFontStyle(TTF_Font *font, TTF_FontStyleFlags style);                                                                           // Set a font's current style.
 TTF_FontStyleFlags TTF_GetFontStyle(const TTF_Font *font);                                                                                 // Query a font's current style.
 bool TTF_SetFontOutline(TTF_Font *font, int outline);                                                                                      // Set a font's current outline.
@@ -80,6 +83,8 @@ bool TTF_SetFontScript(TTF_Font *font, Uint32 script);                          
 Uint32 TTF_GetFontScript(TTF_Font *font);                                                                                                  // Get the script used for text shaping a font.
 Uint32 TTF_GetGlyphScript(Uint32 ch);                                                                                                      // Get the script used by a 32-bit codepoint.
 bool TTF_SetFontLanguage(TTF_Font *font, const char *language_bcp47);                                                                      // Set language to be used for text shaping by a font.
+bool TTF_SetFontFeatures(TTF_Font *font, const TTF_FontFeature *features, int count);                                                      // Set the OpenType features used when shaping text with a font.
+TTF_FontFeature * TTF_GetFontFeatures(const TTF_Font *font, int *count);                                                                   // Get the OpenType features used when shaping text with a font.
 bool TTF_FontHasGlyph(TTF_Font *font, Uint32 ch);                                                                                          // Check whether a glyph is provided by the font for a UNICODE codepoint.
 SDL_Surface * TTF_GetGlyphImage(TTF_Font *font, Uint32 ch, TTF_ImageType *image_type);                                                     // Get the pixel image for a UNICODE codepoint.
 SDL_Surface * TTF_GetGlyphImageForIndex(TTF_Font *font, Uint32 glyph_index, TTF_ImageType *image_type);                                    // Get the pixel image for a character index.

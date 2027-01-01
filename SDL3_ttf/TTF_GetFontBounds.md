@@ -36,7 +36,8 @@ is useful for reserving space before you know what text will be drawn. The
 bounds cover every glyph in the font, including tall accented capitals and
 symbols, so they usually extend well past the ascent and descent.
 
-The bounds include the font style and outline, but not fallback fonts.
+The bounds include the font style and outline, but not fallback fonts. For
+variable fonts they describe the default instance of the font.
 
 ## Thread Safety
 
