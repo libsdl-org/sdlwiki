@@ -94,7 +94,9 @@ SDL_Surface * TTF_GetGlyphImageForIndex(TTF_Font *font, Uint32 glyph_index, TTF_
 bool TTF_GetGlyphMetrics(TTF_Font *font, Uint32 ch, int *minx, int *maxx, int *miny, int *maxy, int *advance);                             // Query the metrics (dimensions) of a font's glyph for a UNICODE codepoint.
 bool TTF_GetGlyphKerning(TTF_Font *font, Uint32 previous_ch, Uint32 ch, int *kerning);                                                     // Query the kerning size between the glyphs of two UNICODE codepoints.
 bool TTF_GetStringSize(TTF_Font *font, const char *text, size_t length, int *w, int *h);                                                   // Calculate the dimensions of a rendered string of UTF-8 text.
+bool TTF_GetStringBoundingBox(TTF_Font *font, const char *text, size_t length, SDL_Rect *rect);                                            // Calculate the bounding box of the pixels drawn for a string of UTF-8 text.
 bool TTF_GetStringSizeWrapped(TTF_Font *font, const char *text, size_t length, int wrap_width, int *w, int *h);                            // Calculate the dimensions of a rendered string of UTF-8 text.
+bool TTF_GetStringBoundingBoxWrapped(TTF_Font *font, const char *text, size_t length, int wrap_width, SDL_Rect *rect);                     // Calculate the bounding box of the pixels drawn for a string of UTF-8 text wrapped to multiple lines.
 bool TTF_MeasureString(TTF_Font *font, const char *text, size_t length, int max_width, int *measured_width, size_t *measured_length);      // Calculate how much of a UTF-8 string will fit in a given width.
 SDL_Surface * TTF_RenderText_Solid(TTF_Font *font, const char *text, size_t length, SDL_Color fg);                                         // Render UTF-8 text at fast quality to a new 8-bit surface.
 SDL_Surface * TTF_RenderText_Solid_Wrapped(TTF_Font *font, const char *text, size_t length, SDL_Color fg, int wrapLength);                 // Render word-wrapped UTF-8 text at fast quality to a new 8-bit surface.
@@ -153,6 +155,7 @@ bool TTF_InsertTextString(TTF_Text *text, int offset, const char *string, size_t
 bool TTF_AppendTextString(TTF_Text *text, const char *string, size_t length);                                                              // Append UTF-8 text to a text object.
 bool TTF_DeleteTextString(TTF_Text *text, int offset, int length);                                                                         // Delete UTF-8 text from a text object.
 bool TTF_GetTextSize(TTF_Text *text, int *w, int *h);                                                                                      // Get the size of a text object.
+bool TTF_GetTextBoundingBox(TTF_Text *text, SDL_Rect *rect);                                                                               // Get the bounding box of the pixels drawn for a text object.
 bool TTF_GetTextSubString(TTF_Text *text, int offset, TTF_SubString *substring);                                                           // Get the substring of a text object that surrounds a text offset.
 bool TTF_GetTextSubStringForLine(TTF_Text *text, int line, TTF_SubString *substring);                                                      // Get the substring of a text object that contains the given line.
 TTF_SubString ** TTF_GetTextSubStringsForRange(TTF_Text *text, int offset, int length, int *count);                                        // Get the substrings of a text object that contain a range of text.
